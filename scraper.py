@@ -22,8 +22,37 @@ URLS = [
     "https://www.sma.de/produkte/solar-wechselrichter/sunny-tripower-125",
     "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy"
 ]
+HERSTELLER_URLS_DATEI = "hersteller_urls.json"
 DATEN_DATEI = "sma_daten.json"
 HISTORY_DATEI = "history.json"
+
+def lade_ziel_urls():
+    """Kombiniert die Standard-URLs mit optionalen SMA-URLs aus hersteller_urls.json."""
+    ziel_urls = list(URLS)
+    seen = set(ziel_urls)
+    ext = load_json(HERSTELLER_URLS_DATEI, {})
+    kandidaten = []
+    if isinstance(ext, dict):
+        kandidaten.extend(ext.get("sma_urls", []) or [])
+        kandidaten.extend(ext.get("alle_urls", []) or [])
+        h_map = ext.get("hersteller_urls", {})
+        if isinstance(h_map, dict):
+            for k, v in h_map.items():
+                if "sma" in str(k).lower() and isinstance(v, list):
+                    kandidaten.extend(v)
+    elif isinstance(ext, list):
+        kandidaten.extend(ext)
+
+    for raw in kandidaten:
+        u = str(raw or "").strip()
+        if not u.startswith(("http://", "https://")):
+            continue
+        if "sma.de" not in u.lower() and "sma-sunny.com" not in u.lower():
+            continue
+        if u not in seen:
+            seen.add(u)
+            ziel_urls.append(u)
+    return ziel_urls
 
 def extrahiere_links(html, source_url=None):
     soup = BeautifulSoup(html, 'html.parser')
@@ -63,7 +92,8 @@ def extrahiere_links(html, source_url=None):
     return ergebnisse
 
 async def hole_daten():
-    print(f"🚀 Starte Browser für SMA Überwachung...")
+    ziel_urls = lade_ziel_urls()
+    print(f"🚀 Starte Browser für SMA Überwachung ({len(ziel_urls)} Seiten)...")
 
     alle_daten = {}
 
@@ -74,7 +104,7 @@ async def hole_daten():
         )
         page = await context.new_page()
 
-        for url in URLS:
+        for url in ziel_urls:
             print(f"   Lade Seite: {url}")
             try:
                 await page.goto(url, wait_until="networkidle", timeout=60000)
