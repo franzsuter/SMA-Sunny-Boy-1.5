@@ -1,0 +1,27 @@
+{
+  "exportedAt": "2026-11-29T16:18:25.945Z",
+  "hinweis": "Diese Datei einfach ins Hauptverzeichnis deines GitHub-Repos (franzsuter/SMA-Sunny-Boy-1.5) hochladen – scraper.py liest alle SMA-URLs automatisch mit ein.",
+  "sma_urls": [],
+  "hersteller_urls": {
+    "Fronius": [
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24-plus/fronius-symo-gen24-12-0-plus-sc",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24/fronius-symo-gen24-12-0-sc",
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter"
+    ],
+    "Sungrow": [
+      "https://www.sungrowpower.com/de/de/c-i-sgcx-p3",
+      "https://support.sungrowpower.com/ProductResources?type=0"
+    ]
+  },
+  "alle_urls": [
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24-plus/fronius-symo-gen24-12-0-plus-sc",
+    "https://www.sungrowpower.com/de/de/c-i-sgcx-p3",
+    "https://support.sungrowpower.com/ProductResources?type=0",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24/fronius-symo-gen24-12-0-sc",
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter"
+  ]
+}
