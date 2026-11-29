@@ -19,12 +19,13 @@ def save_json(filepath, data):
 URLS = [
     "https://www.sma.de/produkte/solar-wechselrichter/sunny-boy-15-20-25",
     "https://www.sma.de/produkte/solar-wechselrichter/sunny-tripower-x-60",
-    "https://www.sma.de/produkte/solar-wechselrichter/sunny-tripower-125"
+    "https://www.sma.de/produkte/solar-wechselrichter/sunny-tripower-125",
+    "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy"
 ]
 DATEN_DATEI = "sma_daten.json"
 HISTORY_DATEI = "history.json"
 
-def extrahiere_links(html):
+def extrahiere_links(html, source_url=None):
     soup = BeautifulSoup(html, 'html.parser')
     ergebnisse = {}
 
@@ -52,10 +53,13 @@ def extrahiere_links(html):
                 # normalize href
                 if href.startswith('/'):
                     href = "https://www.sma.de" + href
-                ergebnisse[href] = {
+                entry = {
                     "Titel": text,
                     "Link": href
                 }
+                if source_url:
+                    entry["Quellen"] = [source_url]
+                ergebnisse[href] = entry
     return ergebnisse
 
 async def hole_daten():
@@ -76,9 +80,15 @@ async def hole_daten():
                 await page.goto(url, wait_until="networkidle", timeout=60000)
                 await page.wait_for_timeout(5000) # Give it some time to render JS
                 html = await page.content()
-                daten = extrahiere_links(html)
+                daten = extrahiere_links(html, source_url=url)
                 print(f"   => {len(daten)} Downloads/Links auf {url} gefunden.")
-                alle_daten.update(daten)
+                for href, entry in daten.items():
+                    if href in alle_daten:
+                        existing_sources = set(alle_daten[href].get("Quellen", []))
+                        existing_sources.update(entry.get("Quellen", []))
+                        alle_daten[href]["Quellen"] = sorted(existing_sources)
+                    else:
+                        alle_daten[href] = entry
             except Exception as e:
                 print(f"⚠️ Fehler beim Abrufen der Seite {url}: {e}")
 
@@ -100,7 +110,7 @@ async def main():
     for url, daten in neue_daten.items():
         if url not in alte_daten:
             neue_funde.append({"url": url, "bezeichnung": daten['Titel'], "typ": "NEU"})
-        elif alte_daten[url] != daten:
+        elif alte_daten[url].get("Titel") != daten.get("Titel"):
             anderungen.append({"url": url, "bezeichnung": daten['Titel'], "typ": "UPDATE"})
 
     # Check for removed items? For now we just care about new and updated, just like hw-monitor
