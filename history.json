@@ -1,5 +1,275 @@
 [
     {
+        "datum": "29.11.2026 13:42",
+        "funde": [
+            {
+                "url": "https://d3yvy865gav9f.cloudfront.net/asset/851725204959/document_p443hu26al1gh9vrj2vo6nur0f/STPSE-Batteries-TI-de-14.pdf?content-disposition=inline",
+                "bezeichnung": "Sunny Tripower Smart Energy: Zugelassene Batterien und Informationen zum Batteriekommunikationsanschluss",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPxx-3SE-40-DS-de-22.pdf",
+                "bezeichnung": "STPxx-3SE-40-DS-de-22.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPxx-3SE-40-DS-en-22.pdf",
+                "bezeichnung": "STPxx-3SE-40-DS-en-22.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_maxEinspeiseleistung-de-14.pdf",
+                "bezeichnung": "HK_maxEinspeiseleistung-de-14.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_prognosebasierte_Betriebsstrategie-de-12.pdf",
+                "bezeichnung": "HK_prognosebasierte_Betriebsstrategie-de-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_STPSE_Konformitaet-FNN-de-10.pdf",
+                "bezeichnung": "HK_STPSE_Konformitaet-FNN-de-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK-14a_EnWG-de-10.pdf",
+                "bezeichnung": "HK-14a_EnWG-de-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_EnFluRi-de-14.pdf",
+                "bezeichnung": "HK_EnFluRi-de-14.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_STPSE-40_CEI021_en_10.pdf",
+                "bezeichnung": "HK_STPSE-40_CEI021_en_10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_maxEinspeiseleistung-en-14.pdf",
+                "bezeichnung": "HK_maxEinspeiseleistung-en-14.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK_prognosebasierte_Betriebsstrategie-en-12.pdf",
+                "bezeichnung": "HK_prognosebasierte_Betriebsstrategie-en-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/HK-STPSE-RCMU-en-10.pdf",
+                "bezeichnung": "HK-STPSE-RCMU-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_CE_STPxx-3SE-40_de_12.pdf",
+                "bezeichnung": "ZE_CE_STPxx-3SE-40_de_12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_CE_STPxx-3SE-40_en_12.pdf",
+                "bezeichnung": "ZE_CE_STPxx-3SE-40_en_12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/PARAMETER-HTML_STPxx-3SE-40_30109R_V11.zip",
+                "bezeichnung": "PARAMETER-HTML_STPxx-3SE-40_30109R_V11.zip",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/FW4-08-39-R_STP5_10-3SE-40.zip",
+                "bezeichnung": "FW4-08-39-R_STP5_10-3SE-40.zip",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/DynTarif-BA-de-14.pdf",
+                "bezeichnung": "DynTarif-BA-de-14.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPx0-3SE-40-BE-de-12.pdf",
+                "bezeichnung": "STPx0-3SE-40-BE-de-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/Troubleshooting_HomeStorage-SG-de-12.pdf",
+                "bezeichnung": "Troubleshooting_HomeStorage-SG-de-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPSE-Batteries-TI-de-17.pdf",
+                "bezeichnung": "STPSE-Batteries-TI-de-17.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPx0-3SE-40-BE-en-12.pdf",
+                "bezeichnung": "STPx0-3SE-40-BE-en-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPx0-3SE-40-IS-xx-13.pdf",
+                "bezeichnung": "STPx0-3SE-40-IS-xx-13.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/Troubleshooting_HomeStorage-SG-en-12.pdf",
+                "bezeichnung": "Troubleshooting_HomeStorage-SG-en-12.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPSE-Batteries-TI-en-17.pdf",
+                "bezeichnung": "STPSE-Batteries-TI-en-17.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/DynTarif-BA-en-14.pdf",
+                "bezeichnung": "DynTarif-BA-en-14.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40_EN50549-1&-10_en_13.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40_EN50549-1&-10_en_13.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-DK1-2019LV_DK2-2019LV_TR3-3-1.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-DK1-2019LV_DK2-2019LV_TR3-3-1.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-CB-IEC_62109-1b_62109-2b-en-10.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-CB-IEC_62109-1b_62109-2b-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-NRS-097-2-1-2017-en-10.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-NRS-097-2-1-2017-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40_UNE217002.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40_UNE217002.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40_TED749-NTS.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40_TED749-NTS.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40_IEC 61727_IEC 62116_en _10.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40_IEC 61727_IEC 62116_en _10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_EN61000-6-x_EMC_STPx0-3SE-40-Presumtion-of-Conformity-en-10.pdf",
+                "bezeichnung": "ZE_EN61000-6-x_EMC_STPx0-3SE-40-Presumtion-of-Conformity-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-C10-11-en-10.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-C10-11-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40_CEI-021_en_13.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40_CEI-021_en_13.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-SE-40-CE-EMC_62920-en-10.pdf",
+                "bezeichnung": "ZE_STPxx-SE-40-CE-EMC_62920-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx3SE-40_G98-en-10.pdf",
+                "bezeichnung": "ZE_STPxx3SE-40_G98-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx3SE-40_G99-en-10.pdf",
+                "bezeichnung": "ZE_STPxx3SE-40_G99-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-NA-EEA-NE7-CH-2020-en-10.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-NA-EEA-NE7-CH-2020-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/STPxx-3SE-40-TOR-Erzeuger-Typ-A-certificate-en-10.pdf",
+                "bezeichnung": "STPxx-3SE-40-TOR-Erzeuger-Typ-A-certificate-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_STPxx-3SE-40-VDE4105_0124-en-11.pdf",
+                "bezeichnung": "ZE_STPxx-3SE-40-VDE4105_0124-en-11.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/ZE_VDE-0126-STPxx-3SE-40-en-10.pdf",
+                "bezeichnung": "ZE_VDE-0126-STPxx-3SE-40-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/SI-SBSE-STPSE-Backup-PL-de-31.pdf",
+                "bezeichnung": "SI-SBSE-STPSE-Backup-PL-de-31.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/EIFS_2_2018_Paraeinst-STPSE-TI-de-10.pdf",
+                "bezeichnung": "EIFS_2_2018_Paraeinst-STPSE-TI-de-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/TOR-Erzeuger-Paraeinst-STPSE-TI-de-10.pdf",
+                "bezeichnung": "TOR-Erzeuger-Paraeinst-STPSE-TI-de-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/SI-SBSE-STPSE-Backup-PL-en-31.pdf",
+                "bezeichnung": "SI-SBSE-STPSE-Backup-PL-en-31.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/EIFS_2_2018_Paraeinst-STPSE-TI-en-10.pdf",
+                "bezeichnung": "EIFS_2_2018_Paraeinst-STPSE-TI-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/EN50549-1-Mini-Parasetting-TI-en-10.pdf",
+                "bezeichnung": "EN50549-1-Mini-Parasetting-TI-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/EN50549-1-Micro-Parasetting-TI-en-10.pdf",
+                "bezeichnung": "EN50549-1-Micro-Parasetting-TI-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/SMA_Sunny_Tripower_Smart_Energy_Broschuere-de-10.pdf",
+                "bezeichnung": "SMA_Sunny_Tripower_Smart_Energy_Broschuere-de-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/Brochure_HomeStorageSolution_DE_240429_01.pdf",
+                "bezeichnung": "Brochure_HomeStorageSolution_DE_240429_01.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/SMA_Sunny_Tripower_Smart_Energy_Brochure-en-10.pdf",
+                "bezeichnung": "SMA_Sunny_Tripower_Smart_Energy_Brochure-en-10.pdf",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://files.sma.de/downloads/Brochure_HomeStorageSolution_EN_240515_01.pdf",
+                "bezeichnung": "Brochure_HomeStorageSolution_EN_240515_01.pdf",
+                "typ": "NEU"
+            }
+        ]
+    },
+    {
         "datum": "28.11.2026 16:39",
         "funde": []
     },
@@ -190,15 +460,5 @@
     {
         "datum": "29.10.2026 14:59",
         "funde": []
-    },
-    {
-        "datum": "28.10.2026 14:53",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/ZE_STPxx-80_IEC-TS-62910_en_10.pdf",
-                "bezeichnung": "ZE_STPxx-80_IEC-TS-62910_en_10.pdf",
-                "typ": "NEU"
-            }
-        ]
     }
 ]
