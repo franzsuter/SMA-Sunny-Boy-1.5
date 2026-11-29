@@ -1,11 +1,314 @@
 {
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_EN.pdf": {
+        "Titel": "ApplicationGuide  Asymmetric Generation with Fronius inverters EN",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_EN.pdf",
+        "Dokumenttyp": "Application Guide",
+        "Sprache": "EN",
+        "Groesse": "1,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_UKR.pdf": {
+        "Titel": "ApplicationGuide  Asymmetric Generation with Fronius inverters UKR",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_UKR.pdf",
+        "Dokumenttyp": "Application Guide",
+        "Sprache": "UK",
+        "Groesse": "1,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_GEN24_Verto_Tauro_Earth_Fault_Alarm_Setup_EN_AU_v1_0.pdf": {
+        "Titel": "Fronius GEN24, Verto & Tauro Series - Earth Fault Alarm Setup as per AS/NZS 5033",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_GEN24_Verto_Tauro_Earth_Fault_Alarm_Setup_EN_AU_v1_0.pdf",
+        "Dokumenttyp": "Application Guide",
+        "Sprache": "EN",
+        "Groesse": "825,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_Whitepaper_Application_Guide_Verto_Plus_Full_Backup_EN-English.pdf": {
+        "Titel": "Application Guide Verto Plus Full Backup",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_Whitepaper_Application_Guide_Verto_Plus_Full_Backup_EN-English.pdf",
+        "Dokumenttyp": "Application Guide",
+        "Sprache": "EN",
+        "Groesse": "1,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_10_Year_Warranty_Plus_210x297_EN_AU.pdf": {
+        "Titel": "Fronius 10 Year Warranty Plus Brochure (AU)",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_10_Year_Warranty_Plus_210x297_EN_AU.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "EN",
+        "Groesse": "896,6 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_EN_AUS.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus AUS",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_EN_AUS.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "EN",
+        "Groesse": "12 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_ES.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus ES",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_ES.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "ES",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_NL.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus NL",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_NL.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "NL",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_PT.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus PT",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_PT.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "PT",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_RO.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus RO",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_RO.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "RO",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_SV.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus SV",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_SV.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "SV",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_CS.pdf": {
+        "Titel": "SE Broschüre Fronius Verto & Verto Plus CZ",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_CS.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "CS",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_DE.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_DE.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "DE",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_EN.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus EN",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_EN.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "EN-US",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Verto_VertoPlus_IT.pdf": {
+        "Titel": "Brochure Fronius Verto and Verto Plus IT",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Verto_VertoPlus_IT.pdf",
+        "Dokumenttyp": "Brochure",
+        "Sprache": "IT",
+        "Groesse": "10,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_Brochure__Magazine_SE_BRO_FroniusEnergySolution_EN_EN-English.pdf": {
         "Titel": "SE_BRO_FroniusEnergySolution_EN",
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_Brochure__Magazine_SE_BRO_FroniusEnergySolution_EN_EN-English.pdf",
         "Dokumenttyp": "Brochure",
         "Sprache": "EN",
         "Groesse": "1,1 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates%20myFronius/Zertifikat_NA-Schutz%20mit%20abgesetzer%20Spannungsmessung_Deutschland_VDE-AR-N%204105-2026.pdf": {
+        "Titel": "Konformität NA Schutz mit abgesetzter Spannungsmessung gem. VDE-AR-N 4105:2026-03 | Fronius Wechselrichter",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates%20myFronius/Zertifikat_NA-Schutz%20mit%20abgesetzer%20Spannungsmessung_Deutschland_VDE-AR-N%204105-2026.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "DE",
+        "Groesse": "523,3 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_TOR-Erzeuger_TypA_OVE-R25_Fronius_Verto_15_0-33_0_Plus_DE.pdf": {
+        "Titel": "Conformity TOR Erzeuger Typ A | OVE R25 Fronius Verto 15.0 - 33.0 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_TOR-Erzeuger_TypA_OVE-R25_Fronius_Verto_15_0-33_0_Plus_DE.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "DE",
+        "Groesse": "2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_Fronius_Verto_15_0-33_3_Plus_DE.pdf": {
+        "Titel": "Conformity VDE-AR-N 4105 Fronius Verto 15.0 – 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_Fronius_Verto_15_0-33_3_Plus_DE.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "DE",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_NA-Protection_Fronius_Verto_15.pdf": {
+        "Titel": "Conformity VDE-AR-N 4105 NA protection Fronius Verto 15.0 – 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_NA-Protection_Fronius_Verto_15.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "DE",
+        "Groesse": "521,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_2018_NA_protection_Fronius_Symo_GEN24_6_0-12_0_SC_DE_EN.pdf": {
+        "Titel": "Conformity VDE-AR-N 4105 NA protection Fronius Symo GEN24 6.0 - 12.0 (Plus) SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_2018_NA_protection_Fronius_Symo_GEN24_6_0-12_0_SC_DE_EN.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN, DE",
+        "Groesse": "471,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_EGD_Conformity_PPDS_P4_Fronius_Verto_15_0-33_3_Plus_CZ.pdf": {
+        "Titel": "Conformity PPDS P4 Fronius Verto and Verto Plus 15.0 - 33.3",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_EGD_Conformity_PPDS_P4_Fronius_Verto_15_0-33_3_Plus_CZ.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "CS",
+        "Groesse": "736,9 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EMC_Standards_IEC_61000-3-11_-12,_IEC_61000-6-2_-3_-4_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity EMC Standards (IEC 61000-3-11/-12, IEC 61000-6-2/-3/-4) Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EMC_Standards_IEC_61000-3-11_-12,_IEC_61000-6-2_-3_-4_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "938,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1-_FD_C11-519-11_RfG_France_Fronius_Verto_150_-333_Plus_MULTI.pdf": {
+        "Titel": "Conformity EN 50549-1| FD C11-519-11 RfG France Fronius Verto 15.0 -33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1-_FD_C11-519-11_RfG_France_Fronius_Verto_150_-333_Plus_MULTI.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN, FR",
+        "Groesse": "660,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_-2_RfG_Poland_Type_A+B_Fronius_Verto_150_-_333_Plus__MULTI.pdf": {
+        "Titel": "Conformity EN 50549-1/-2 RfG Poland Type A+B Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_-2_RfG_Poland_Type_A+B_Fronius_Verto_150_-_333_Plus__MULTI.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN, PL",
+        "Groesse": "1,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity EN 50549-1 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_RfG_Poland_Fronius_Symo_GEN24_Plus_30_-_50_SC_PL-Polish.pdf": {
         "Titel": "Conformity EN 50549-1 RfG Poland Fronius Symo GEN24 (Plus) 3.0 - 5.0 SC",
@@ -15,13 +318,269 @@
         "Groesse": "1,8 MB",
         "Geschuetzt": false
     },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2-_FD_C11-519-12_RfG_France_Fronius_Verto_150_-_333_Plus_MULTI.pdf": {
+        "Titel": "Conformity EN 50549-2| FD C11-519-12 RfG France Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2-_FD_C11-519-12_RfG_France_Fronius_Verto_150_-_333_Plus_MULTI.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN, FR",
+        "Groesse": "678,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2_Fronius_Verto_150_-_333_Plus__EN-English.pdf": {
+        "Titel": "Conformity EN 50549-2 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2_Fronius_Verto_150_-_333_Plus__EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549_Appendix_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity EN 50549 Appendix Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549_Appendix_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "843,6 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_60529_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity IEC 60529 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_60529_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62109-1_-2_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity IEC 62109-1/-2 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62109-1_-2_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "1,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62116_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity IEC 62116 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62116_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63027_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity IEC 63027 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63027_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63112_Fronius_Verto_150_-_333_Plus_EN-English.pdf": {
+        "Titel": "Conformity IEC 63112 Fronius Verto 15.0 - 33.3 Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63112_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+        "Dokumenttyp": "Certificate",
+        "Sprache": "EN",
+        "Groesse": "2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_EN_AUS.pdf": {
+        "Titel": "Datasheet Fronius Verto AUS",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_EN_AUS.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "EN",
+        "Groesse": "2,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_CS.pdf": {
+        "Titel": "DE Datenblatt Fronius Verto Plus CZ",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_CS.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "CS",
+        "Groesse": "2,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_DE.pdf": {
+        "Titel": "Datasheet Fronius Verto Plus DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_DE.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "DE",
+        "Groesse": "1,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN.pdf": {
+        "Titel": "Datasheet Fronius Verto Plus EN",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "EN",
+        "Groesse": "1,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_AUS.pdf": {
+        "Titel": "Datasheet Fronius Verto Plus AUS",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_AUS.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "EN",
+        "Groesse": "2,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_UK.pdf": {
+        "Titel": "Verto and Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_UK.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "EN",
+        "Groesse": "903,5 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_ES.pdf": {
+        "Titel": "Datasheet Fronius Verto Plus ES",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_ES.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "ES",
+        "Groesse": "1,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_HU.pdf": {
+        "Titel": "Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_HU.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "HU",
+        "Groesse": "832,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_IT.pdf": {
+        "Titel": "Datasheet Fronius Verto Plus IT",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_IT.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "IT",
+        "Groesse": "3,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_NL.pdf": {
+        "Titel": "Fronius Verto Plus 15.0 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_NL.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "NL",
+        "Groesse": "1,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PL.pdf": {
+        "Titel": "Fronius Verto Plus PL",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PL.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "PL",
+        "Groesse": "1,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PT.pdf": {
+        "Titel": "Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PT.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "PT",
+        "Groesse": "805,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_RO.pdf": {
+        "Titel": "Fronius Verto Plus invertor",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_RO.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "RO",
+        "Groesse": "559,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Primo_GEN24-SC_SV_SV-Swedish.pdf": {
         "Titel": "Datablad_Fronius_Primo_GEN24-SC_SV",
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Primo_GEN24-SC_SV_SV-Swedish.pdf",
         "Dokumenttyp": "Datasheet",
         "Sprache": "SV",
         "Groesse": "248,7 KB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Symo_GEN24-SC_HR_HR-Croatian.pdf": {
         "Titel": "Podatkovna_tablica_Fronius_Symo_GEN24-SC_HR",
@@ -29,7 +588,11 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "HR",
         "Groesse": "260,1 KB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_PL_PL-Polish.pdf": {
         "Titel": "Fronius Symo GEN24 SC and GEN24 Plus SC 3.0 to 12.0 kW",
@@ -37,7 +600,59 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "PL",
         "Groesse": "1,4 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_DA_DA-Danish.pdf": {
+        "Titel": "Datablad_Fronius_Verto_Plus_DA",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_DA_DA-Danish.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "DA",
+        "Groesse": "934,6 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_HR-Croatian.pdf": {
+        "Titel": "Tehnički list_Fronius_Verto_Plus_HR",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_HR-Croatian.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "HR",
+        "Groesse": "924,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_Print_HR-Croatian.pdf": {
+        "Titel": "Tehnički list_Fronius_Verto_Plus_HR_Print",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_Print_HR-Croatian.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "HR",
+        "Groesse": "944,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_SV_SV-Swedish.pdf": {
+        "Titel": "Datablad_Fronius_Verto_Plus_SV",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_SV_SV-Swedish.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "SV",
+        "Groesse": "444,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_Plus_SC_3-12_kW_FR-French.pdf": {
         "Titel": "SE Datasheet Fronius Symo GEN24 Plus SC 3-12 kW FR",
@@ -45,7 +660,11 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "FR",
         "Groesse": "1,4 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC,_GEN24_Plus_SC_30-120_kW_EN-English.pdf": {
         "Titel": "SE Datenblatt Fronius Symo GEN24 SC & GEN24 SC Plus 3.0 bis 12.0 kW EN",
@@ -53,7 +672,11 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "EN",
         "Groesse": "1,4 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_DE-German.pdf": {
         "Titel": "SE Datenblatt Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 bis 12.0 kW DE",
@@ -61,7 +684,11 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "DE",
         "Groesse": "786,7 KB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_HU-Hungarian.pdf": {
         "Titel": "Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 to 12.0 kW",
@@ -69,7 +696,11 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "HU",
         "Groesse": "1,4 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_IT-Italian.pdf": {
         "Titel": "Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 to 12.0 kW",
@@ -77,7 +708,35 @@
         "Dokumenttyp": "Datasheet",
         "Sprache": "IT",
         "Groesse": "1,4 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Product_Documents_Datasheet_Verto_Plus_PL-Polish.pdf": {
+        "Titel": "Datasheet Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Product_Documents_Datasheet_Verto_Plus_PL-Polish.pdf",
+        "Dokumenttyp": "Datasheet",
+        "Sprache": "PL",
+        "Groesse": "643,6 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_L_MULTI.pdf": {
+        "Titel": "EU-DECLARATION OF CONFORMITY Packaging GEN24 L",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_L_MULTI.pdf",
+        "Dokumenttyp": "Declaration of Conformity",
+        "Sprache": "multi",
+        "Groesse": "5,6 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_S_MULTI.pdf": {
         "Titel": "EU-DECLARATION OF CONFORMITY Packaging GEN24 S",
@@ -95,13 +754,365 @@
         "Groesse": "6,1 MB",
         "Geschuetzt": false
     },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_SC_12K_MULTI.pdf": {
+        "Titel": "EU-DECLARATION OF CONFORMITY Symo GEN24 6.0/8.0/10.0/12.0 (Plus) SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_SC_12K_MULTI.pdf",
+        "Dokumenttyp": "Declaration of Conformity",
+        "Sprache": "multi",
+        "Groesse": "6,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Sales_Arguments_ES.pdf": {
+        "Titel": "Sales Arguments ES",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Sales_Arguments_ES.pdf",
+        "Dokumenttyp": "Flyer",
+        "Sprache": "ES",
+        "Groesse": "761,3 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_Flyer_Energy_Cost_Assistant_EN_UK_EN-UK-English.pdf": {
+        "Titel": "Energy Cost Assistant EN UK",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_Flyer_Energy_Cost_Assistant_EN_UK_EN-UK-English.pdf",
+        "Dokumenttyp": "Flyer",
+        "Sprache": "EN-UK",
+        "Groesse": "2,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Declaration_integrated_PV-RCM_EN.pdf": {
+        "Titel": "Integrated PV RCM Fronius inverters",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Declaration_integrated_PV-RCM_EN.pdf",
+        "Dokumenttyp": "Manufacturer Declaration",
+        "Sprache": "EN",
+        "Groesse": "110,5 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Oversizing_Fronius_Verto_15.pdf": {
+        "Titel": "Oversizing Fronius Verto 15.0 - 33.3 (Plus)",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Oversizing_Fronius_Verto_15.pdf",
+        "Dokumenttyp": "Manufacturer Declaration",
+        "Sprache": "DE, EN",
+        "Groesse": "636,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Safety_Disconnection_from_AC_Side_EN-English.pdf": {
         "Titel": "Safety Disconnection from AC Side",
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Safety_Disconnection_from_AC_Side_EN-English.pdf",
         "Dokumenttyp": "Manufacturer Declaration",
         "Sprache": "EN",
         "Groesse": "173,1 KB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,BG.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,BG.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "BG",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,CS.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,CS.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "CS",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DA.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DA",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DE.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DE.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DE",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EA.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EN",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EL",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ES.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ES.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ES",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ET.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ET.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ET",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FI.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FI.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FI",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FR",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "HR",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HU.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HU.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "HU",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,IT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,IT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "IT",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LT",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LV.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LV",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,NL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,NL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "NL",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PL",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,RO.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,RO.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "RO",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SK.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SK",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SV.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SV",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,TR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,TR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "TR",
+        "Groesse": "28,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,UK.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,UK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "UK",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,BG.pdf": {
         "Titel": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
@@ -294,6 +1305,342 @@
         "Sprache": "UK",
         "Groesse": "23,4 MB",
         "Geschuetzt": false
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,DE.pdf": {
+        "Titel": "GEN24, Tauro and Verto Country Setup Menu",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,DE.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DE",
+        "Groesse": "1,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,EA.pdf": {
+        "Titel": "GEN24, Tauro and Verto Country Setup Menu",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,EA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EN",
+        "Groesse": "1,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,ES.pdf": {
+        "Titel": "GEN24, Tauro and Verto Country Setup Menu",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,ES.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ES",
+        "Groesse": "1,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,BG.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,BG.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "BG",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,CS.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,CS.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "CS",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DA.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DA",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DE.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DE.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DE",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EA.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EN",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EL",
+        "Groesse": "28,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ES.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ES.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ES",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ET.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ET.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ET",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FI.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FI.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FI",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FR",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "HR",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HU.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HU.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "HU",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,IT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,IT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "IT",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LT",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LV.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LV",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,NL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,NL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "NL",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PB.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PB.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "32,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PL",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PT.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,RO.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,RO.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "RO",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SK.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SK",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SL.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SL",
+        "Groesse": "28,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SV.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SV",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,TR.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,TR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "TR",
+        "Groesse": "28,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,UK.pdf": {
+        "Titel": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,UK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "UK",
+        "Groesse": "28,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,BG.pdf": {
         "Titel": "Fronius Symo GEN24 3 - 5 kW Plus SC",
@@ -495,13 +1842,869 @@
         "Groesse": "23,6 MB",
         "Geschuetzt": false
     },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,BG.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,BG.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "BG",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,CS.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,CS.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "CS",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DA.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DA",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DE.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DE.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "DE",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EA.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EA.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EN",
+        "Groesse": "12 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EL.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "EL",
+        "Groesse": "12,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ES.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ES.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ES",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ET.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ET.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "ET",
+        "Groesse": "12 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FI.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FI.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FI",
+        "Groesse": "12 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FR.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "FR",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,HU.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,HU.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "HU",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,IT.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,IT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "IT",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LT.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LT",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LV.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "LV",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,NL.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,NL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "NL",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PB.pdf": {
+        "Titel": "Fronius Verto Plus 15.0 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PB.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "11,8 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PL.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PL",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PT.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PT.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "PT",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,RO.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,RO.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "RO",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SK.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SK",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SL.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SL.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SL",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SV.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SV.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "SV",
+        "Groesse": "12,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,TR.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,TR.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "TR",
+        "Groesse": "12,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,UK.pdf": {
+        "Titel": "Fronius Verto Plus 15 - 33.3 kW",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,UK.pdf",
+        "Dokumenttyp": "Operating Instruction",
+        "Sprache": "UK",
+        "Groesse": "12,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_1_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 1",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_1_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "4,6 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_2_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 2",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_2_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "6 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_3_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 3",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_3_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "2,8 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_4_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 4",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_4_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_5_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 5",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_5_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_6_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 6",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_6_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "2,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_7_.png": {
+        "Titel": "Image Fronius Verto Plus Mood 7",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_7_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Carpenter_1_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Tischler 1",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Carpenter_1_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Carpenter_2_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Tischler 2",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Carpenter_2_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "6 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_1_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Bauer 1",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_1_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_2_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Bauer 2",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_2_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "6,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_3_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Bauer 3",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_3_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_4_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Bauer 4",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_4_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "3,4 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus__Reserva_Mood_1_.png": {
+        "Titel": "Image Fronius Verto Plus & Reserva Mood 1",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Mood_Image_Fronius_Verto_Plus__Reserva_Mood_1_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "2,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Product_Image_Product_Image_Fronius_Verto_Plus_169_.png": {
+        "Titel": "Product Image Fronius Verto Plus 16:9",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Pictures/SE_Product_Image_Product_Image_Fronius_Verto_Plus_169_.png",
+        "Dokumenttyp": "Picture",
+        "Sprache": "multi",
+        "Groesse": "365,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_Child_.png": {
+        "Titel": "Image Fronius Verto Plus Mood Bauer Kind",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Mood_Image_Fronius_Verto_Plus_Mood_Farmer_Child_.png",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "multi",
+        "Groesse": "2,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Mood_Image_Fronius_Verto_Plus__Reserva_Mood_1_.png": {
+        "Titel": "Image Fronius Verto Plus & Reserva Mood 2",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Mood_Image_Fronius_Verto_Plus__Reserva_Mood_1_.png",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "multi",
+        "Groesse": "3,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus.jpg": {
+        "Titel": "Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus.jpg",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "DE, EN",
+        "Groesse": "2,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus_Produktbild.jpg": {
+        "Titel": "Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus_Produktbild.jpg",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "DE, EN",
+        "Groesse": "2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus_Reference.jpg": {
+        "Titel": "Fronius Verto Plus Reference",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PPIC_Fronius_Verto_Plus_Reference.jpg",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "EN, DE",
+        "Groesse": "3,5 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Reference_Image_Fronius_Verto_Reference_Image_2_.png": {
+        "Titel": "Fronius Verto Referenzbild 2",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_Reference_Image_Fronius_Verto_Reference_Image_2_.png",
+        "Dokumenttyp": "Press Photo",
+        "Sprache": "multi",
+        "Groesse": "3,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/PI_Fronius_Produkt-Verto-Plus_DE.docx": {
+        "Titel": "PressRelease Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/PI_Fronius_Produkt-Verto-Plus_DE.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "DE",
+        "Groesse": "321,4 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/PI_Fronius_Produkt-Verto-Plus_EN.docx": {
+        "Titel": "PressRelease Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/PI_Fronius_Produkt-Verto-Plus_EN.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "EN",
+        "Groesse": "320,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_CS-Czech.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_CS-Czech.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "CS",
+        "Groesse": "232,9 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_DE.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar_DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_DE.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "DE",
+        "Groesse": "275,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_ES-Spanish.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_ES-Spanish.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "ES-ES",
+        "Groesse": "232,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_FR-French.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_FR-French.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "FR",
+        "Groesse": "232,9 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_IT-Italian.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_IT-Italian.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "IT",
+        "Groesse": "232,8 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_PL-Polish.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_PL-Polish.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "PL",
+        "Groesse": "233,1 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_PT-Portuguese.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_PT-Portuguese.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "PT",
+        "Groesse": "232,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_TR-Turkish.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_TR-Turkish.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "TR",
+        "Groesse": "232,7 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_en-US.docx": {
+        "Titel": "SE_PI_Fronius_Advance_notice_Intersolar_en-US",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/SE_PI_Fronius_Advance_notice_Intersolar_en-US.docx",
+        "Dokumenttyp": "Press Release",
+        "Sprache": "EN-US",
+        "Groesse": "275,1 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,2402.pdf": {
+        "Titel": "Fronius Symo GEN24",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,2402.pdf",
+        "Dokumenttyp": "Quick Guide",
+        "Sprache": "multi",
+        "Groesse": "3,1 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,3021.pdf": {
+        "Titel": "Fronius Verto Plus",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,3021.pdf",
+        "Dokumenttyp": "Quick Guide",
+        "Sprache": "multi",
+        "Groesse": "4,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Software/SE_Software_Fronius_Verto_Plus_ond_PVSyst_pan_EN-English.zip": {
+        "Titel": "Fronius Verto (Plus) ond PVSyst pan",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Software/SE_Software_Fronius_Verto_Plus_ond_PVSyst_pan_EN-English.zip",
+        "Dokumenttyp": "Software",
+        "Sprache": "EN",
+        "Groesse": "42 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets%20myFronius/SE_Whitepaper_Application_Guide_NA_Protection_VDE-AR-N_41052026_DE_DE-German.pdf": {
+        "Titel": "Application Guide NA Protection VDE-AR-N 4105:2026 DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets%20myFronius/SE_Whitepaper_Application_Guide_NA_Protection_VDE-AR-N_41052026_DE_DE-German.pdf",
+        "Dokumenttyp": "Application Guide",
+        "Sprache": "DE",
+        "Groesse": "329,1 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_ES.pdf": {
+        "Titel": "Fronius Backup Power Solution",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_ES.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "ES",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_PT.pdf": {
+        "Titel": "Fronius Backup Power Solution",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_PT.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "PT",
+        "Groesse": "1,9 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_DE.pdf": {
+        "Titel": "Lösungsblatt Module Level Shutdown Tigo TS4",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_DE.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "DE",
+        "Groesse": "173,5 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_EN.pdf": {
+        "Titel": "Solutionsheet Module Level Shutdown Tigo TS4",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_EN.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "EN",
+        "Groesse": "141,3 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Notification_of_SPD_triggering_DE.pdf": {
+        "Titel": "Lösungsblatt Anzeige einer Auslösung der Überspannungseinrichtungen (SPDs)",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Notification_of_SPD_triggering_DE.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "DE",
+        "Groesse": "1,2 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_DE.pdf": {
+        "Titel": "Lösungsblatt Optimierer BRC M500",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_DE.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "DE",
+        "Groesse": "502 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_EN.pdf": {
+        "Titel": "Solutionsheet Optimizer BRC M500",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_EN.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "EN",
+        "Groesse": "490,4 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_Fronius_MicroGrid_DE_DE-German.pdf": {
+        "Titel": "SE Lösungsblatt Fronius MicroGrid DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_Fronius_MicroGrid_DE_DE-German.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "DE",
+        "Groesse": "834,1 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_PV_Genset_solution_DE_DE-German.pdf": {
+        "Titel": "SE Lösungsblatt PV-Genset Lösung  DE",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_PV_Genset_solution_DE_DE-German.pdf",
+        "Dokumenttyp": "Solution Sheet",
+        "Sprache": "DE",
+        "Groesse": "1,7 MB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/User%20Information/SE__Compatibility_matrix_Reserva_PL-Polish.docx": {
+        "Titel": "Macierz kompatybilności Reserva",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/User%20Information/SE__Compatibility_matrix_Reserva_PL-Polish.docx",
+        "Dokumenttyp": "User Information",
+        "Sprache": "PL",
+        "Groesse": "101 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
+    "https://www.fronius.com/~/downloads/Solar%20Energy/User%20Information/SE__Compatibility_matrix_Reserva_Pro_PL-Polish.docx": {
+        "Titel": "Macierz kompatybilności Reserva Pro",
+        "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/User%20Information/SE__Compatibility_matrix_Reserva_Pro_PL-Polish.docx",
+        "Dokumenttyp": "User Information",
+        "Sprache": "PL",
+        "Groesse": "99,2 KB",
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+        ]
+    },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Warranty%20Label/SE_GARAN_Label_GEN24_SC.zip": {
         "Titel": "GARAN Label GEN24 SC",
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Warranty%20Label/SE_GARAN_Label_GEN24_SC.zip",
         "Dokumenttyp": "Warranty Label",
         "Sprache": "multi",
         "Groesse": "8,1 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "Quellen": [
+            "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+            "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
+        ]
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_LCA_GEN24_Plus_EN.pdf": {
         "Titel": "Whitepaper LCA Fronius GEN24 EN",
