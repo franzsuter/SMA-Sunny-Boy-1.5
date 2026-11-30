@@ -1,5 +1,9 @@
 [
     {
+        "datum": "30.11.2026 15:47",
+        "funde": []
+    },
+    {
         "datum": "30.11.2026 14:16",
         "funde": []
     },
@@ -436,21 +440,6 @@
             {
                 "url": "https://files.sma.de/downloads/blindleistungseinstellungen-TI-en-10.pdf",
                 "bezeichnung": "blindleistungseinstellungen-TI-en-10.pdf",
-                "typ": "NEU"
-            }
-        ]
-    },
-    {
-        "datum": "03.11.2026 15:53",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/AFCI-general-TI-de-13.pdf",
-                "bezeichnung": "AFCI-general-TI-de-13.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/AFCI-general-TI-en-13.pdf",
-                "bezeichnung": "AFCI-general-TI-en-13.pdf",
                 "typ": "NEU"
             }
         ]

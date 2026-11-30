@@ -1,5 +1,705 @@
 [
     {
+        "datum": "30.11.2026 16:47",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_UKR.pdf",
+                "bezeichnung": "ApplicationGuide  Asymmetric Generation with Fronius inverters UKR",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_ES.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus ES",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_NL.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus NL",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_PT.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus PT",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_RO.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus RO",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_SV.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus SV",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_CS.pdf",
+                "bezeichnung": "SE Broschüre Fronius Verto & Verto Plus CZ",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_EN.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_EGD_Conformity_PPDS_P4_Fronius_Verto_15_0-33_3_Plus_CZ.pdf",
+                "bezeichnung": "Conformity PPDS P4 Fronius Verto and Verto Plus 15.0 - 33.3",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_RfG_Poland_Fronius_Symo_GEN24_Plus_30_-_50_SC_PL-Polish.pdf",
+                "bezeichnung": "Conformity EN 50549-1 RfG Poland Fronius Symo GEN24 (Plus) 3.0 - 5.0 SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_CS.pdf",
+                "bezeichnung": "DE Datenblatt Fronius Verto Plus CZ",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_ES.pdf",
+                "bezeichnung": "Datasheet Fronius Verto Plus ES",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_HU.pdf",
+                "bezeichnung": "Fronius Verto Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_NL.pdf",
+                "bezeichnung": "Fronius Verto Plus 15.0 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PL.pdf",
+                "bezeichnung": "Fronius Verto Plus PL",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_PT.pdf",
+                "bezeichnung": "Fronius Verto Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_RO.pdf",
+                "bezeichnung": "Fronius Verto Plus invertor",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Primo_GEN24-SC_SV_SV-Swedish.pdf",
+                "bezeichnung": "Datablad_Fronius_Primo_GEN24-SC_SV",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Symo_GEN24-SC_HR_HR-Croatian.pdf",
+                "bezeichnung": "Podatkovna_tablica_Fronius_Symo_GEN24-SC_HR",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_PL_PL-Polish.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC and GEN24 Plus SC 3.0 to 12.0 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_DA_DA-Danish.pdf",
+                "bezeichnung": "Datablad_Fronius_Verto_Plus_DA",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_HR-Croatian.pdf",
+                "bezeichnung": "Tehnički list_Fronius_Verto_Plus_HR",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_HR_Print_HR-Croatian.pdf",
+                "bezeichnung": "Tehnički list_Fronius_Verto_Plus_HR_Print",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Datasheet_Fronius_Verto_Plus_SV_SV-Swedish.pdf",
+                "bezeichnung": "Datablad_Fronius_Verto_Plus_SV",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_HU-Hungarian.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 to 12.0 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Product_Documents_Datasheet_Verto_Plus_PL-Polish.pdf",
+                "bezeichnung": "Datasheet Verto Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Sales_Arguments_ES.pdf",
+                "bezeichnung": "Sales Arguments ES",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_Flyer_Energy_Cost_Assistant_EN_UK_EN-UK-English.pdf",
+                "bezeichnung": "Energy Cost Assistant EN UK",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,BG.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,CS.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ES.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,ET.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FI.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,HU.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,LV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,NL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,PT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,RO.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,SV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,TR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,UK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,BG.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,CS.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,DA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,EL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,ES.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,ET.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,FI.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,HR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,HU.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,NL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,PL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,PT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,RO.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,SK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,SL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,SV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,TR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,UK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,ES.pdf",
+                "bezeichnung": "GEN24, Tauro and Verto Country Setup Menu",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,BG.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,CS.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ES.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,ET.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FI.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,HU.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,LV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,NL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PB.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,PT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,RO.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,SV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,TR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,UK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,BG.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,CS.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,DA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,EL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,ES.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,ET.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,FI.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,HR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,HU.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,LT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,LV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,NL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,PB.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,PL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,PT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,RO.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,SK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,SL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,SV.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,TR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,UK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,BG.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,CS.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DA.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EL.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ES.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ET.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FI.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,HU.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LT.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,LV.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,NL.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PB.pdf",
+                "bezeichnung": "Fronius Verto Plus 15.0 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PL.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,PT.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,RO.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SK.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SL.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,SV.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,TR.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,UK.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_ES.pdf",
+                "bezeichnung": "Fronius Backup Power Solution",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup-power%20Solution_PT.pdf",
+                "bezeichnung": "Fronius Backup Power Solution",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_DE.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (DE)",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_FR.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (FR)",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_IT.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (IT)",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_DE.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (DE)",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_FR.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (FR)",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_IT.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (IT)",
+                "typ": "NEU"
+            }
+        ]
+    },
+    {
         "datum": "30.11.2026 15:16",
         "funde": [
             {
@@ -2087,15 +2787,5 @@
     {
         "datum": "04.11.2026 16:59",
         "funde": []
-    },
-    {
-        "datum": "03.11.2026 16:53",
-        "funde": [
-            {
-                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Safety_Disconnection_from_AC_Side_EN-English.pdf",
-                "bezeichnung": "Safety Disconnection from AC Side",
-                "typ": "NEU"
-            }
-        ]
     }
 ]
