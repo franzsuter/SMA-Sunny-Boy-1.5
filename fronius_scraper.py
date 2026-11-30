@@ -1,16 +1,23 @@
 """Monitor the GEN24 and optional hersteller_urls.json download catalogues using the website's own search API."""
 import argparse
+import io
 import json
 import os
 import re
 import time
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
+
+try:
+    from pypdf import PdfReader
+except ImportError:
+    PdfReader = None
 
 BASE_URL = 'https://www.fronius.com'
 SEARCH_URL = BASE_URL + '/de/download-center'
@@ -21,6 +28,7 @@ HERSTELLER_URLS_FILE = 'hersteller_urls.json'
 DATA_FILE = 'fronius_daten.json'
 HISTORY_FILE = 'fronius_history.json'
 STATUS_FILE = 'fronius_status.json'
+MAX_PDF_BYTES = 60 * 1024 * 1024
 
 
 class ScanError(RuntimeError):
@@ -260,6 +268,174 @@ def save_json(path, data):
     os.replace(temporary, path)
 
 
+def parse_pdf_date(raw):
+    """Wandelt PDF-Datumsstrings wie 'D:20260127143022+01'00'' in '2026-01-27' um."""
+    if not raw:
+        return ''
+    m = re.search(r'(\d{4})(\d{2})(\d{2})', str(raw))
+    if not m:
+        return ''
+    y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if 1990 <= y <= 2100 and 1 <= mo <= 12 and 1 <= d <= 31:
+        return f'{y:04d}-{mo:02d}-{d:02d}'
+    return ''
+
+
+def parse_http_date(raw):
+    if not raw:
+        return ''
+    try:
+        dt = parsedate_to_datetime(raw)
+        return dt.strftime('%Y-%m-%d')
+    except Exception:
+        return ''
+
+
+def extract_pdf_info_from_bytes(pdf_bytes, url='', last_modified='', etag=''):
+    """Liest Dokumentnummer, Version, Ausgabedatum, Erstellungsdatum und Deckblatt-Auszug aus einem PDF."""
+    if PdfReader is None:
+        return None
+    reader = PdfReader(io.BytesIO(pdf_bytes))
+    meta = reader.metadata or {}
+
+    info = {}
+    if last_modified:
+        info['Server_Datum'] = parse_http_date(last_modified) or last_modified
+        info['_last_modified'] = last_modified
+    if etag:
+        info['_etag'] = etag
+
+    erstellt = parse_pdf_date(meta.get('/CreationDate'))
+    geaendert = parse_pdf_date(meta.get('/ModDate'))
+    if erstellt:
+        info['Erstellungsdatum'] = erstellt
+    if geaendert:
+        info['Aenderungsdatum'] = geaendert
+
+    pdf_titel = str(meta.get('/Title') or '').strip()
+    if pdf_titel:
+        info['PDF_Titel'] = pdf_titel[:160]
+
+    total_pages = len(reader.pages)
+    info['Seiten'] = total_pages
+
+    # Erste 3 Seiten + letzte Seite für Deckblatt, Impressum, Dokumentnummer & Version auslesen
+    page_indices = list(range(min(3, total_pages)))
+    if total_pages > 3:
+        page_indices.append(total_pages - 1)
+
+    texts = []
+    for idx in page_indices:
+        try:
+            txt = reader.pages[idx].extract_text() or ''
+            texts.append(txt)
+        except Exception:
+            pass
+    combined = '\n'.join(texts)
+    clean_cover = ' '.join(' '.join(texts[:2]).split())
+    if clean_cover:
+        info['Deckblatt_Auszug'] = clean_cover[:380]
+
+    # Dokumentnummer (z. B. 42,0426,0492,DE oder 42,0410,2973)
+    doc_num_match = (
+        re.search(r'\b\d{2},\d{4},\d{4}(?:,[A-Z]{2})?\b', combined)
+        or re.search(r'\b\d{2},\d{4},\d{4}(?:,[A-Z]{2})?\b', unquote(url))
+    )
+    if doc_num_match:
+        info['Dokumentnummer'] = doc_num_match.group(0)
+
+    # Fronius-Version + Datum im Format "017-27012026" oder "017-05052026"
+    ver_date_match = re.search(r'\b(\d{3})-(\d{2})(\d{2})(20\d{2})\b', combined)
+    if ver_date_match:
+        info['Version'] = ver_date_match.group(0)
+        info['Ausgabedatum'] = f'{ver_date_match.group(2)}.{ver_date_match.group(3)}.{ver_date_match.group(4)}'
+    else:
+        ver_match = (
+            re.search(r'\b(?:Version|Rev\.?|Ausgabe)\s*[:.]?\s*([0-9]+(?:\.[0-9]+)*)\b', combined, re.IGNORECASE)
+            or re.search(r'\b(V\d{1,3}(?:\.\d+)?)\b', combined)
+        )
+        if ver_match:
+            info['Version'] = ver_match.group(1)
+        date_match = (
+            re.search(r'\b(?:Stand|Datum|Date|Issued|Edition)\s*[:.]?\s*(\d{2}\.\d{2}\.20\d{2}|\d{2}/20\d{2}|20\d{2}-\d{2}-\d{2})\b', combined, re.IGNORECASE)
+            or re.search(r'\b(\d{2}\.\d{2}\.20\d{2})\b', combined)
+        )
+        if date_match:
+            info['Ausgabedatum'] = date_match.group(1)
+
+    return info
+
+
+def head_pdf_headers(url):
+    req = Request(url, method='HEAD', headers={'User-Agent': 'DocumentMonitor/1.0'})
+    with urlopen(req, timeout=20) as resp:
+        return (resp.headers.get('Last-Modified') or '', resp.headers.get('ETag') or '',
+                int(resp.headers.get('Content-Length') or 0))
+
+
+def download_pdf_bytes(url):
+    req = Request(url, headers={'User-Agent': 'DocumentMonitor/1.0'})
+    with urlopen(req, timeout=90) as resp:
+        last_mod = resp.headers.get('Last-Modified') or ''
+        etag = resp.headers.get('ETag') or ''
+        data = resp.read(MAX_PDF_BYTES + 1)
+        if len(data) > MAX_PDF_BYTES:
+            raise ValueError('PDF größer als 60 MB')
+        return data, last_mod, etag
+
+
+def enrich_documents_with_pdf_info(documents, old_documents):
+    """Reichert Fronius-PDFs mit Vorab-Metadaten (Version, Dokumentnummer, Erstellungsdatum, Deckblatt) an."""
+    if PdfReader is None:
+        print('ℹ️ pypdf nicht installiert – überspringe PDF-Vorabauslesung.')
+        return
+
+    reused = 0
+    extracted = 0
+    for url, doc in documents.items():
+        if not unquote(urlsplit(url).path).lower().endswith('.pdf'):
+            continue
+        if doc.get('Geschuetzt'):
+            continue
+
+        old_doc = old_documents.get(url) if isinstance(old_documents, dict) else None
+        old_info = old_doc.get('PDF_Info') if isinstance(old_doc, dict) else None
+
+        last_mod, etag, content_len = '', '', 0
+        try:
+            last_mod, etag, content_len = head_pdf_headers(url)
+        except Exception:
+            pass
+
+        # Cache nutzen, wenn PDF bereits ausgelesen wurde und sich Größe/Header nicht geändert haben
+        if isinstance(old_info, dict) and old_info.get('Seiten'):
+            same_size = old_doc.get('Groesse') == doc.get('Groesse')
+            same_lm = (not last_mod) or (old_info.get('_last_modified') == last_mod)
+            same_etag = (not etag) or (old_info.get('_etag') == etag)
+            if same_size and same_lm and same_etag:
+                doc['PDF_Info'] = old_info
+                reused += 1
+                continue
+
+        if content_len and content_len > MAX_PDF_BYTES:
+            print(f'   Überspringe sehr großes PDF ({content_len // (1024*1024)} MB): {doc.get("Titel")}')
+            continue
+
+        try:
+            pdf_bytes, dl_lm, dl_etag = download_pdf_bytes(url)
+            info = extract_pdf_info_from_bytes(pdf_bytes, url=url,
+                                               last_modified=dl_lm or last_mod,
+                                               etag=dl_etag or etag)
+            if info:
+                doc['PDF_Info'] = info
+                extracted += 1
+                print(f'   PDF ausgelesen: {doc.get("Titel")} -> Ver={info.get("Version", "-")} | DokNr={info.get("Dokumentnummer", "-")} | Erstellt={info.get("Erstellungsdatum", "-")}')
+        except Exception as exc:
+            print(f'⚠️ PDF-Vorabauslesung fehlgeschlagen für {url}: {exc}')
+
+    print(f'Fronius PDF-Metadaten: {extracted} neu ausgelesen, {reused} aus Cache übernommen.')
+
+
 def update_snapshot(directory, documents, stamp):
     if not documents:
         raise ScanError('Keine Dokumente gefunden; der bisherige Bestand bleibt erhalten.')
@@ -284,6 +460,9 @@ def run(directory, fetch=request):
     extra_urls = load_fronius_urls(directory)
     try:
         documents = collect_documents(fetch, extra_urls=extra_urls) if extra_urls else collect_documents(fetch)
+        if fetch is request:
+            old_documents = load_json(directory / DATA_FILE, {})
+            enrich_documents_with_pdf_info(documents, old_documents)
         changes = update_snapshot(directory, documents, stamp)
     except Exception as exc:
         save_json(directory / STATUS_FILE, {
