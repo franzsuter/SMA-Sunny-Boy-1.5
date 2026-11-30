@@ -29,6 +29,22 @@ DATA_FILE = 'fronius_daten.json'
 HISTORY_FILE = 'fronius_history.json'
 STATUS_FILE = 'fronius_status.json'
 MAX_PDF_BYTES = 60 * 1024 * 1024
+PDF_ALLOWED_LANGS = {'', 'DE', 'FR', 'IT', 'EN', 'MULTI', 'ML', 'INT', 'ALL', 'EA'}
+WARRANTY_SOURCE_URL = BASE_URL + '/de-ch/switzerland/solarenergie/installateure-partner/service-support/garantiemodelle'
+WARRANTY_DOCUMENTS = [
+    ('Garantiebedingungen Wechselrichter und Zubehör (DE)', 'DE',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_DE.pdf'),
+    ('Garantiebedingungen Wechselrichter und Zubehör (FR)', 'FR',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_FR.pdf'),
+    ('Garantiebedingungen Wechselrichter und Zubehör (IT)', 'IT',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_IT.pdf'),
+    ('Garantiebedingungen Batterie (DE)', 'DE',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_DE.pdf'),
+    ('Garantiebedingungen Batterie (FR)', 'FR',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_FR.pdf'),
+    ('Garantiebedingungen Batterie (IT)', 'IT',
+     BASE_URL + '/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_IT.pdf'),
+]
 
 
 class ScanError(RuntimeError):
@@ -344,11 +360,15 @@ def extract_pdf_info_from_bytes(pdf_bytes, url='', last_modified='', etag=''):
     if doc_num_match:
         info['Dokumentnummer'] = doc_num_match.group(0)
 
-    # Fronius-Version + Datum im Format "017-27012026" oder "017-05052026"
+    # Fronius-Version + Datum im Format "017-27012026" oder Garantie-Code "DE_0326" / "FR_0326"
     ver_date_match = re.search(r'\b(\d{3})-(\d{2})(\d{2})(20\d{2})\b', combined)
+    warranty_ver_match = re.search(r'\b((?:DE|FR|IT|EN)_(0[1-9]|1[0-2])(\d{2}))\b', combined)
     if ver_date_match:
         info['Version'] = ver_date_match.group(0)
         info['Ausgabedatum'] = f'{ver_date_match.group(2)}.{ver_date_match.group(3)}.{ver_date_match.group(4)}'
+    elif warranty_ver_match:
+        info['Version'] = warranty_ver_match.group(1)
+        info['Ausgabedatum'] = f'{warranty_ver_match.group(2)}/20{warranty_ver_match.group(3)}'
     else:
         ver_match = (
             re.search(r'\b(?:Version|Rev\.?|Ausgabe)\s*[:.]?\s*([0-9]+(?:\.[0-9]+)*)\b', combined, re.IGNORECASE)
@@ -366,16 +386,43 @@ def extract_pdf_info_from_bytes(pdf_bytes, url='', last_modified='', etag=''):
     return info
 
 
+def is_relevant_pdf_language(doc, url):
+    """Lässt DE, FR, IT, EN, multi/ML und leere Sprachfelder durch; überspringt andere Einzelsprachen (PL, BG, TR, ...)."""
+    lang = str(doc.get('Sprache') or '').strip().upper()
+    if lang in PDF_ALLOWED_LANGS:
+        return True
+    fname = unquote(urlsplit(url).path).upper()
+    if any(tok in fname for tok in ('_MULTI', '_ML', '_DE_EN', '_DE-EN', 'DE-GERMAN', 'FR-FRENCH', 'IT-ITALIAN')):
+        return True
+    return False
+
+
+def add_warranty_documents(documents):
+    """Fügt die offiziellen Fronius-Garantiebedingungen (Wechselrichter & Batterie, DE/FR/IT) hinzu."""
+    for title, lang, url in WARRANTY_DOCUMENTS:
+        if url in documents:
+            continue
+        documents[url] = {
+            'Titel': title,
+            'Link': url,
+            'Dokumenttyp': 'Warranty',
+            'Sprache': lang,
+            'Groesse': '',
+            'Geschuetzt': False,
+            'Quellen': [WARRANTY_SOURCE_URL],
+        }
+
+
 def head_pdf_headers(url):
     req = Request(url, method='HEAD', headers={'User-Agent': 'DocumentMonitor/1.0'})
-    with urlopen(req, timeout=20) as resp:
+    with urlopen(req, timeout=12) as resp:
         return (resp.headers.get('Last-Modified') or '', resp.headers.get('ETag') or '',
                 int(resp.headers.get('Content-Length') or 0))
 
 
 def download_pdf_bytes(url):
     req = Request(url, headers={'User-Agent': 'DocumentMonitor/1.0'})
-    with urlopen(req, timeout=90) as resp:
+    with urlopen(req, timeout=45) as resp:
         last_mod = resp.headers.get('Last-Modified') or ''
         etag = resp.headers.get('ETag') or ''
         data = resp.read(MAX_PDF_BYTES + 1)
@@ -385,17 +432,21 @@ def download_pdf_bytes(url):
 
 
 def enrich_documents_with_pdf_info(documents, old_documents):
-    """Reichert Fronius-PDFs mit Vorab-Metadaten (Version, Dokumentnummer, Erstellungsdatum, Deckblatt) an."""
+    """Reichert relevante Fronius-PDFs (DE/FR/IT/EN/multi) mit Vorab-Metadaten an."""
     if PdfReader is None:
         print('ℹ️ pypdf nicht installiert – überspringe PDF-Vorabauslesung.')
         return
 
     reused = 0
     extracted = 0
+    skipped_lang = 0
     for url, doc in documents.items():
         if not unquote(urlsplit(url).path).lower().endswith('.pdf'):
             continue
         if doc.get('Geschuetzt'):
+            continue
+        if not is_relevant_pdf_language(doc, url):
+            skipped_lang += 1
             continue
 
         old_doc = old_documents.get(url) if isinstance(old_documents, dict) else None
@@ -407,9 +458,12 @@ def enrich_documents_with_pdf_info(documents, old_documents):
         except Exception:
             pass
 
+        if content_len and not doc.get('Groesse'):
+            doc['Groesse'] = f'{content_len / (1024 * 1024):.1f} MB' if content_len >= 1024 * 1024 else f'{max(1, content_len // 1024)} KB'
+
         # Cache nutzen, wenn PDF bereits ausgelesen wurde und sich Größe/Header nicht geändert haben
         if isinstance(old_info, dict) and old_info.get('Seiten'):
-            same_size = old_doc.get('Groesse') == doc.get('Groesse')
+            same_size = (not doc.get('Groesse')) or (old_doc.get('Groesse') == doc.get('Groesse'))
             same_lm = (not last_mod) or (old_info.get('_last_modified') == last_mod)
             same_etag = (not etag) or (old_info.get('_etag') == etag)
             if same_size and same_lm and same_etag:
@@ -433,7 +487,7 @@ def enrich_documents_with_pdf_info(documents, old_documents):
         except Exception as exc:
             print(f'⚠️ PDF-Vorabauslesung fehlgeschlagen für {url}: {exc}')
 
-    print(f'Fronius PDF-Metadaten: {extracted} neu ausgelesen, {reused} aus Cache übernommen.')
+    print(f'Fronius PDF-Metadaten: {extracted} neu ausgelesen, {reused} aus Cache, {skipped_lang} Fremdsprachen übersprungen.')
 
 
 def update_snapshot(directory, documents, stamp):
@@ -461,6 +515,8 @@ def run(directory, fetch=request):
     try:
         documents = collect_documents(fetch, extra_urls=extra_urls) if extra_urls else collect_documents(fetch)
         if fetch is request:
+            add_warranty_documents(documents)
+            documents = dict(sorted(documents.items()))
             old_documents = load_json(directory / DATA_FILE, {})
             enrich_documents_with_pdf_info(documents, old_documents)
         changes = update_snapshot(directory, documents, stamp)
