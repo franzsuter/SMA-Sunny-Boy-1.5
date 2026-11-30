@@ -1,5 +1,9 @@
 [
     {
+        "datum": "30.11.2026 20:53",
+        "funde": []
+    },
+    {
         "datum": "30.11.2026 15:47",
         "funde": []
     },
@@ -425,21 +429,6 @@
             {
                 "url": "https://files.sma.de/downloads/SB_STP-Diagnosefunktion-TI-en-14.pdf",
                 "bezeichnung": "SB_STP-Diagnosefunktion-TI-en-14.pdf",
-                "typ": "NEU"
-            }
-        ]
-    },
-    {
-        "datum": "04.11.2026 15:59",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/blindleistungseinstellungen-TI-de-10.pdf",
-                "bezeichnung": "blindleistungseinstellungen-TI-de-10.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/blindleistungseinstellungen-TI-en-10.pdf",
-                "bezeichnung": "blindleistungseinstellungen-TI-en-10.pdf",
                 "typ": "NEU"
             }
         ]

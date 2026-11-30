@@ -1,5 +1,35 @@
 [
     {
+        "datum": "30.11.2026 21:53",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,CS.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,HR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,PT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,SK.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            }
+        ]
+    },
+    {
         "datum": "30.11.2026 16:47",
         "funde": [
             {
@@ -2782,10 +2812,6 @@
     },
     {
         "datum": "05.11.2026 17:12",
-        "funde": []
-    },
-    {
-        "datum": "04.11.2026 16:59",
         "funde": []
     }
 ]
