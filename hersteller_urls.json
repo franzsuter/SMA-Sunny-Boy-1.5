@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T10:25:12.886Z",
+  "exportedAt": "2026-12-01T12:58:24.823Z",
   "hinweis": "Diese Datei einfach ins Hauptverzeichnis deines GitHub-Repos (franzsuter/SMA-Sunny-Boy-1.5) hochladen – scraper.py liest alle SMA-URLs automatisch mit ein.",
   "sma_urls": [
     "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
@@ -9,7 +9,18 @@
     "Fronius": [
       "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24-plus/fronius-symo-gen24-12-0-plus-sc",
       "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+      "https://shop.fronius.com/de_DE/verto-4-210-420/",
+      "https://shop.fronius.com/de_DE/verto-4-210-422/",
+      "https://shop.fronius.com/de_DE/verto-4-210-424/",
+      "https://shop.fronius.com/de_DE/verto-4-210-432/",
+      "https://shop.fronius.com/de_DE/verto-4-210-402/",
+      "https://shop.fronius.com/de_DE/verto-4-210-404/",
+      "https://shop.fronius.com/de_DE/verto-4-210-406/",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-15-0-plus",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-17-5-plus",
       "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-4-0-plus-sc",
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-3-0-plus-sc",
       "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-6-plus-sc",
       "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-0-plus-sc",
       "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-6-sc",
@@ -23,7 +34,7 @@
       "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
       "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy#downloads"
     ],
-    "www.solaredge.com": [
+    "SolarEdge": [
       "https://www.solaredge.com/de/produkte/eigenheim/wechselrichter/solaredge-home-hub-wechselrichter"
     ],
     "Sunwoda": [
@@ -35,7 +46,18 @@
     "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
     "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy#downloads",
     "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
+    "https://shop.fronius.com/de_DE/verto-4-210-420/",
+    "https://shop.fronius.com/de_DE/verto-4-210-422/",
+    "https://shop.fronius.com/de_DE/verto-4-210-424/",
+    "https://shop.fronius.com/de_DE/verto-4-210-432/",
+    "https://shop.fronius.com/de_DE/verto-4-210-402/",
+    "https://shop.fronius.com/de_DE/verto-4-210-404/",
+    "https://shop.fronius.com/de_DE/verto-4-210-406/",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-15-0-plus",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-17-5-plus",
     "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-4-0-plus-sc",
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-3-0-plus-sc",
     "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-6-plus-sc",
     "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-0-plus-sc",
     "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-6-sc",
