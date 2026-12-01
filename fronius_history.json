@@ -1,5 +1,1140 @@
 [
     {
+        "datum": "01.12.2026 10:52",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Asymmetric_Production_Fronius_Inverters_EN.pdf",
+                "bezeichnung": "ApplicationGuide  Asymmetric Generation with Fronius inverters EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Battery%20Grid%20Limit_DE.pdf",
+                "bezeichnung": "Battery Grid Limit",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_ECA_Guide_DE.pdf",
+                "bezeichnung": "Application Guide Settings Energy Cost Assistent",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_GEN24_Verto_Tauro_Earth_Fault_Alarm_Setup_EN_AU_v1_0.pdf",
+                "bezeichnung": "Fronius GEN24, Verto & Tauro Series - Earth Fault Alarm Setup as per AS/NZS 5033",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Multi_Inverter_Export_Limit_Setup_EN_AU.pdf",
+                "bezeichnung": "Fronius Multi-Inverter Export Limit Setup (AUS)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_PV_Point_Advanced_2025_EN_AU.pdf",
+                "bezeichnung": "PV Point and PV Point Advanced Setup AU",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Repowering_Guideline_DE_GER.pdf",
+                "bezeichnung": "Repowering Guideline",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_APG_Symo_GEN24_Full_Backup_V4_EN_AU.pdf",
+                "bezeichnung": "Symo GEN24 Plus Full Backup Guide AU",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Application%20Guides/SE_Whitepaper_Application_Guide_Verto_Plus_Full_Backup_EN-English.pdf",
+                "bezeichnung": "Application Guide Verto Plus Full Backup",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Darum_Fronius_DE.pdf",
+                "bezeichnung": "Why Fronius brochure",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_10_Year_Warranty_Plus_210x297_EN_AU.pdf",
+                "bezeichnung": "Fronius 10 Year Warranty Plus Brochure (AU)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_GEN24_GEN24Plus_DE.pdf",
+                "bezeichnung": "Broschüre Fronius GEN24, GEN24 Plus DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_VertoPlus_EN_AUS.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Fronius_Verto_Verto_Plus_DE.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Verto_VertoPlus_IT.pdf",
+                "bezeichnung": "Brochure Fronius Verto and Verto Plus IT",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_BRO_Why_Fronius_Sector_integration_DE.pdf",
+                "bezeichnung": "Why Fronius Sector integration DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Brochures/SE_Brochure__Magazine_SE_BRO_FroniusEnergySolution_EN_EN-English.pdf",
+                "bezeichnung": "SE_BRO_FroniusEnergySolution_EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates%20myFronius/Zertifikat_NA-Schutz%20mit%20abgesetzer%20Spannungsmessung_Deutschland_VDE-AR-N%204105-2026.pdf",
+                "bezeichnung": "Konformität NA Schutz mit abgesetzter Spannungsmessung gem. VDE-AR-N 4105:2026-03 | Fronius Wechselrichter",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_EN50549-1_-10_Fronius_Symo_GEN24_6_0_-_12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity EN 50549-1 / -10 Fronius Symo GEN24 6.0 – 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_EN50549-1_-2_France_Fronius_Symo_GEN24_6_0-12_0_SC_FR.pdf",
+                "bezeichnung": "Conformity EN 50549-1 and -2 France Fronius Symo GEN24 6.0 – 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_EN50549-2_-10_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity EN 50549-2 / -10 Fronius Symo GEN24 6.0 – 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_TOR-Erzeuger_TypA_OVE-R25_Fronius_Verto_15_0-33_0_Plus_DE.pdf",
+                "bezeichnung": "Conformity TOR Erzeuger Typ A | OVE R25 Fronius Verto 15.0 - 33.0 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_Fronius_Verto_15_0-33_3_Plus_DE.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 Fronius Verto 15.0 – 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_Conformity_VDE-AR-N_4105_NA-Protection_Fronius_Verto_15.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 NA protection Fronius Verto 15.0 – 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_IEC60068_Fronius_Primo_GEN24_3_0-6_0_Symo_GEN24_6_0-12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity IEC 60068 Environmental Testing Fronius Primo GEN24 (Plus) and Symo GEN24 (Plus)(SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_BV_IEC61683_Fronius_Primo_GEN24_6_0_Symo_GEN24_10_0_SC_EN.pdf",
+                "bezeichnung": "Conformity IEC 61683 Efficiency Measurement Fronius Primo GEN24 6.0 (Plus) and Symo GEN24 10.0 (Plus) (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_CEI0-21_2022_Fronius_Symo_GEN24_5_0_IT_EN.pdf",
+                "bezeichnung": "Conformity CEI 0-21 Fronius Symo GEN24  5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_EMC_Standards_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity EMC Standards Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_EN_50549-1_RfG_Fronius_Symo_GEN24_3_0_-_5_0_EN.pdf",
+                "bezeichnung": "Conformity EN 50549-1 RfG Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_EN_50549-1_RfG_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity EN 50549-1 RfG Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_61727_Fronius_Symo_GEN24_3.pdf",
+                "bezeichnung": "Conformity IEC 61727 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_61727_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity IEC 61727 Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62109_-_1_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity IEC 62109-1 Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62109_-_2_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity IEC 62109-2 Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62109_1_Fronius_Symo_GEN24_3.pdf",
+                "bezeichnung": "Conformity IEC 62109-1 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62109_2_Fronius_Symo_GEN24_3_0_-_5_0_EN.pdf",
+                "bezeichnung": "Conformity IEC 62109-2 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62477_-_1_Fronius_Symo_GEN24_EN.pdf",
+                "bezeichnung": "Conformity IEC 62477-1 Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62909_1_Fronius_Symo_GEN24_and_GEN24_Plus_3_0_-_5_0_EN_PDF.PDF",
+                "bezeichnung": "Conformity IEC 62909_1 Fronius Symo GEN24 and Symo GEN24 Plus 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62909_Fronius_Symo_GEN24_and_GEN24_Plus_6.pdf",
+                "bezeichnung": "Conformity IEC 62909 Fronius Symo GEN24 and Symo GEN24 Plus 6.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_IEC_62920_Fronius_Symo_GEN24_6_0_-_10_0_EN.pdf",
+                "bezeichnung": "Conformity IEC 62920 Fronius Symo GEN24 6.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_2018_NA_protection_Fronius_Symo_GEN24_3_0_-_5_0_DE_EN.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 2018 NA protection Fronius Symo GEN24 3.0 - 5.0 (E.6, E.7)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_2018_NA_protection_Fronius_Symo_GEN24_6_0-12_0_SC_DE_EN.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 NA protection Fronius Symo GEN24 6.0 - 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_2018_NA_protection_Fronius_Symo_GEN24_6_0_-_10_0_DE_EN.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 2018 NA protection Fronius Symo GEN24 6.0 - 10.0 (E.6, E.7)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE-AR-N_4105_Fronius_Symo_GEN24_6_0-12_0_SC_DE_EN.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 Fronius Symo GEN24 6.0 - 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE_0126-1-1_2013_Fronius_Symo_GEN24_3.PDF",
+                "bezeichnung": "Conformity  0126-1-1:2013 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE_0126-1-1_2013_Fronius_Symo_GEN24_3_0_-5_0_DE_PDF.PDF",
+                "bezeichnung": "Conformity  0126-1-1:2013 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE_0126-1-1_2013_Fronius_Symo_GEN24_3_0_-5_0_FR_PDF.PDF",
+                "bezeichnung": "Conformity  0126-1-1:2013 Fronius Symo GEN24 3.0 - 5.0 FR",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity_VDE_0126-1-1_2013_Fronius_Symo_GEN24_DE_EN_FR.PDF",
+                "bezeichnung": "Déclaration de Conformité VFR 2019 Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Conformity__NRS_097-2-1_2017_Ed2_1_South_Africa_Fronius_Symo_GEN24_3_0-6_0_EN.pdf",
+                "bezeichnung": "Conformity NRS 097-2-1:2017 Ed2.1 South Africa Fronius Symo GEN24 6.0-10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_IEC_62116_Fronius_Symo_GEN24_3_0_-_5_0_EN.pdf",
+                "bezeichnung": "IEC 62116 Fronius Symo GEN24 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_LCA_Review_Report_Fronius_GEN24_Plus_EN.PDF",
+                "bezeichnung": "LCA Review Report Fronius GEN24 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Manufacturer_declaration_Spain_RfG_RD_647_TED_749_Fronius_Symo_GEN24_3.pdf",
+                "bezeichnung": "Manufacturer Declaration Spain RfG, RD 647, TED 749 Fronius Symo GEN24 3.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_OVE_Conformity_EMC-Standards_Fronius_Symo_GEN24_12.pdf",
+                "bezeichnung": "Conformity EMC Standards Fronius Symo GEN24 (Plus) 12 SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_AS4777_2_IEC62109_Fronius_Symo_GEN24_6_0-10_0_EN.pdf",
+                "bezeichnung": "Conformity AS / NZS 4777.2 and IEC 62109 Fronius Symo GEN24 (Plus) 6.0 – 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_AS4777_2_IEC62109_Fronius_Symo_GEN24_6_0_-_12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity AS / NZS 4777.2 and IEC 62109 Fronius Symo GEN24 6.0 – 12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_AS_4777.pdf",
+                "bezeichnung": "Conformity AS / NZS 4777.2 | IEC 62109 Fronius Symo GEN24 (Plus) 3.0 – 5.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_CEI0-21_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity CEI 0-21 Fronius Symo GEN24 (Plus) 6.0 – 12.0 SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_CEI0-21_Fronius_Symo_GEN24_6_0-10_0_EN.pdf",
+                "bezeichnung": "Conformity CEI 0-21 Fronius Symo GEN24 6.0 - 10.0 (Plus)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_EMC_Standards_Fronius_Symo_GEN24_6_0-10_0_SC_EN.pdf",
+                "bezeichnung": "Conformity EMC Standards Fronius Symo GEN24 (Plus) 6.0 - 10.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_G98_Fronius_Symo_GEN24_6_0-10_0_SC_EN.pdf",
+                "bezeichnung": "Conformity G98 Fronius Symo GEN24 6.0 - 10.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_G99_Fronius_Symo_GEN24_12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity G99 Fronius Symo GEN24 12.0 (Plus) (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC61727_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity IEC 61727 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC62109_Fronius_Symo_GEN24_6_0-12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity IEC 62109 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC62116_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity IEC 62116 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC62477-1_Fronius_Symo_GEN24_6_0-12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity IEC 62477-1 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC63027_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity IEC 63027 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_IEC63112_Fronius_Symo_GEN24_6_0-12_0_SC_EN.pdf",
+                "bezeichnung": "Conformity IEC 63112 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_NRS097-2-1_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity NRS 097-2-1 Fronius Symo GEN24 6.0 - 12.0 (Plus) (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_TUEV_Conformity_UNE217002_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Conformity UNE 217002 Fronius Symo GEN24 (Plus) 6.0 - 12.0 (SC)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_3.PDF",
+                "bezeichnung": "Type verification test sheet G98 2 Fronius Symo GEN24 3.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_CER_Unbed_TOR_Erzeuger_TypA_OVE_R25_Fronius_Symo_GEN24_6.PDF",
+                "bezeichnung": "Certificat TOR Erzeuger TypA OVE R25 Symo GEN24 6.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EMC_Standards_IEC_61000-3-11_-12,_IEC_61000-6-2_-3_-4_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity EMC Standards (IEC 61000-3-11/-12, IEC 61000-6-2/-3/-4) Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EMC_Standards_IEC_61000-3-2--3_-_IEC_61000-6-2--3--4_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity EMC Standards (IEC 61000-3-2|-3 | IEC 61000-6-2|-3|-4) Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EMC_Standards_IEC_61000-3-2--3_-_IEC_61000-6-2--3--4_Fronius_Symo_GEN24_60_-_100_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity EMC Standards (IEC 61000-3-2|-3 | IEC 61000-6-2|-3|-4) Fronius Symo GEN24 6.0 - 10.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1-_FD_C11-519-11_RfG_France_Fronius_Verto_150_-333_Plus_MULTI.pdf",
+                "bezeichnung": "Conformity EN 50549-1| FD C11-519-11 RfG France Fronius Verto 15.0 -33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_-_FD_C11-519-11_RfG_France_Fronius_Symo_GEN24_30_-_50_Plus_SC_FR-French.pdf",
+                "bezeichnung": "Conformity EN 50549-1 | FD C11-519-11 RfG France Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity EN 50549-1 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-1_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity EN 50549-1 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2-_FD_C11-519-12_RfG_France_Fronius_Verto_150_-_333_Plus_MULTI.pdf",
+                "bezeichnung": "Conformity EN 50549-2| FD C11-519-12 RfG France Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549-2_Fronius_Verto_150_-_333_Plus__EN-English.pdf",
+                "bezeichnung": "Conformity EN 50549-2 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_EN_50549_Appendix_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity EN 50549 Appendix Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_60529_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 60529 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_61727_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 61727 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62109-1--2_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 62109-1|-2 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62109-1_-2_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 62109-1/-2 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62116_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 62116 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_62116_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 62116 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63027_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 63027 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63027_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 63027 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63112_Fronius_Symo_GEN24_30_-_50_Plus_SC_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 63112 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_IEC_63112_Fronius_Verto_150_-_333_Plus_EN-English.pdf",
+                "bezeichnung": "Conformity IEC 63112 Fronius Verto 15.0 - 33.3 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_RETIE_Colombia_Fronius_Inverters_MULTI.pdf",
+                "bezeichnung": "Conformity RETIE Colombia Fronius Inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_TOR-Erzeuger_Typ_A_-_OVE_R25_Fronius_Symo_GEN24_30_-_50_Plus_SC_DE-German.pdf",
+                "bezeichnung": "Conformity TOR-Erzeuger Typ A | OVE R25 Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_VDE-AR-N_4105_NA-Protection_Fronius_Symo_GEN24_30_-_50_Plus_SC_DE-German.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 NA-Protection Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Certificates/SE_Certificates_Conformity_VDE-AR-N_4105_Unit_Certificate_Einheitenzertifikat_Fronius_Symo_GEN24_30_-_50_Plus_SC_DE-German.pdf",
+                "bezeichnung": "Conformity VDE-AR-N 4105 Unit Certificate Einheitenzertifikat Fronius Symo GEN24 3.0 - 5.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24, GEN24Plus 3.0-10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_EN.pdf",
+                "bezeichnung": "Fronius Symo GEN24, GEN24Plus 3.0-10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_EN_AUS.pdf",
+                "bezeichnung": "Fronius Symo GEN24, GEN24 Plus 3.0-10.0 AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_EN_withoutWebshop.pdf",
+                "bezeichnung": "Fronius Symo GEN24, GEN24 Plus 3.0-10.0 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_FR.pdf",
+                "bezeichnung": "Fronius Symo GEN24, GEN24Plus 3.0-10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_GEN24Plus_3_to_10_kW_IT.pdf",
+                "bezeichnung": "Datasheet Fronius Symo GEN24, GEN24Plus 3.0-10.0 IT",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Symo_GEN24_SC_12_kW_IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC12 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_EN_AUS.pdf",
+                "bezeichnung": "Datasheet Fronius Verto AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_DE.pdf",
+                "bezeichnung": "Datasheet Fronius Verto Plus DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN.pdf",
+                "bezeichnung": "Datasheet Fronius Verto Plus EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_AUS.pdf",
+                "bezeichnung": "Datasheet Fronius Verto Plus AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_EN_UK.pdf",
+                "bezeichnung": "Verto and Verto Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_DS_Fronius_Verto_Plus_IT.pdf",
+                "bezeichnung": "Datasheet Fronius Verto Plus IT",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_Plus_SC_3-12_kW_FR-French.pdf",
+                "bezeichnung": "SE Datasheet Fronius Symo GEN24 Plus SC 3-12 kW FR",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC,_GEN24_Plus_SC_30-120_kW_EN-English.pdf",
+                "bezeichnung": "SE Datenblatt Fronius Symo GEN24 SC & GEN24 SC Plus 3.0 bis 12.0 kW EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC_12_kW_IT-Italian.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC 12 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_DE-German.pdf",
+                "bezeichnung": "SE Datenblatt Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 bis 12.0 kW DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_IT-Italian.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 to 12.0 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_IS_Technical_document_for_Planning_IT.PDF",
+                "bezeichnung": "Technical document for Planning",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Product_Documents_Datasheet_Symo_GEN24_SC_3-12_kW_AUS_EN-English.pdf",
+                "bezeichnung": "Fronius Symo GEN24 SC 3.0-12.0 kW AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_L_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Packaging GEN24 L",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_S_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Packaging GEN24 S",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_Plus_SC_5K_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Symo GEN24 3.0/4.0/5.0 Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_SC_12K_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Symo GEN24 6.0/8.0/10.0/12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_UK_PSTI_Declaration_of_Conformity_Fronius%20Products.pdf",
+                "bezeichnung": "UK PSTI Security Statement",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Feature%20Description/SE_FD_Advantages_SPD_Fronius_Inverters_EN.pdf",
+                "bezeichnung": "Advantages of Fronius inverters with optional DC SPD EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Firmware/SE_FW_Changelog_Fronius_GEN24_Tauro_Verto_DE_EN.pdf",
+                "bezeichnung": "Changelog Fronius GEN24 Tauro Verto 1.42.9-1",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Firmware/SE_FW_Changelog_Loxone_DE_EN.pdf",
+                "bezeichnung": "Loxone V1.4.27",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Fronius_UPstorage_Installers_EN_UK.pdf",
+                "bezeichnung": "Fronius UP.storage information for installers",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Fronius_Up_EN_UK.pdf",
+                "bezeichnung": "Fronius UP.storage UK/IE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Formulare/SE_FORM_OrderServiceProcess_IG_DE_GER.pdf",
+                "bezeichnung": "Orderform for Inverters in a Service Case",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_%C3%9Cberdimensionierung_Fronius_Symo_GEN24_3-12_SC_Plus_DE.pdf",
+                "bezeichnung": "Oversizing Fronius Symo GEN24 3.0 - 12.0 SC (Plus)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Anti_Islanding_Protection_Fronius_Inverters_EN-GR.pdf",
+                "bezeichnung": "Requirements of Greek Energy Supply Industry, Anti Islanding Protection, Fronius Inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_CMIM_Declaration_Morocco_Fronius_Symo_GEN24_FR.pdf",
+                "bezeichnung": "CMIM Declaration Morocco Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Compatibility_BRC-Solar_Optimizers_DE_EN.pdf",
+                "bezeichnung": "Compatibility with BRC Solar Optimizers | M500, M600, M700",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Compatibility_Fronius_GEN24_Plus_LG_RESU_FLEX_DE.pdf",
+                "bezeichnung": "Compatibility Primo/Symo GEN24 Plus with LG RESU FLEX",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Compatibility_Fronius_GEN24_Plus_LG_RESU_FLEX_EN.pdf",
+                "bezeichnung": "Compatibility Primo/Symo GEN24 Plus with LG RESU FLEX",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Compatibility_Tigo_TS4-A-F_A-2F_A-O_-X-O_DE_EN.pdf",
+                "bezeichnung": "Compatibility with Tigo Module Level Shutdown Devices (MLSD)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Compliance_IEC_60947-3_DC-switch-disconnector_DC-PV2_Fronius_GEN24_EN.pdf",
+                "bezeichnung": "Compliance IEC 60947-3 DC-switch disconnector DC-PV2 Fronius GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Conformity_FNN-Storage_Chapt4_3-4_4_Fronius_Energystorageystems_DE.pdf",
+                "bezeichnung": "FNN Directive connection and use of storage systems in low voltage grids, Chapter 4.3 (EnFluRi) and Chapter 4.4 (Zero feed-in), Fronius Systems with GEN24 and Verto inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Connection_requirements_Fronius_CEI_021_016_IT.pdf",
+                "bezeichnung": "Connection requirements of CEI 021 and CEI 016",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Declaration_integrated_PV-RCM_EN.pdf",
+                "bezeichnung": "Integrated PV RCM Fronius inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Feed_In_Limitation_GEN24_Verto_Tauro_DE.pdf",
+                "bezeichnung": "Feed-in limitation Fronius GEN24, Verto and Tauro",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Feed_In_Limitation_GEN24_Verto_Tauro_EN.pdf",
+                "bezeichnung": "Feed-in limitation Fronius GEN24, Verto and Tauro",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Manufacturer_Declaration_RfG_implementation_Denmark_Fronius_Inver.pdf",
+                "bezeichnung": "RfG implementation Denmark Fronius Inverter",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Noise_Emissions_Fronius_Symo_GEN24_3.pdf",
+                "bezeichnung": "Noise emission Fronius Symo GEN24 and GEN24 Plus 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Noise_Emissions_Fronius_Symo_GEN24_3_0-5_0_EN.pdf",
+                "bezeichnung": "Noise emission Fronius Symo GEN24 and GEN24 Plus 3.0 - 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Noise_Emissions_Fronius_Symo_GEN24_6_0-10_0_DE.pdf",
+                "bezeichnung": "Noise emission Fronius Symo GEN24 and GEN24 Plus 6.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Noise_Emissions_Fronius_Symo_GEN24_6_0-10_0_EN.pdf",
+                "bezeichnung": "Noise emission Fronius Symo GEN24 and GEN24 Plus 6.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Oversizing_Fronius_Symo_GEN24_3_0-10_0_ROW_DE.pdf",
+                "bezeichnung": "Conformity of Oversizing Fronius Symo GEN24 3.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Oversizing_Fronius_Symo_GEN24_3_10_ROW_EN.pdf",
+                "bezeichnung": "Oversizing Fronius Symo GEN24 3.0 - 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Protection_by_residual_current_monitoring_regarding_Fronius_Symo_GEN24_DE.pdf",
+                "bezeichnung": "Protection by residual current monitoring regarding Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Protection_limits_Setup_GR_Fronius_inverters_EN.pdf",
+                "bezeichnung": "Protection limits Setup GR Fronius inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_10.pdf",
+                "bezeichnung": "Type verification test sheet G98-2 Fronius Symo GEN24 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_3.PDF",
+                "bezeichnung": "Type verification test sheet G98 2 Fronius Symo GEN24 3.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_4.PDF",
+                "bezeichnung": "Type verification test sheet G98 2 Fronius Symo GEN24 4.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_5_0_EN_UK_PDF.PDF",
+                "bezeichnung": "Type verification test sheet G98 2 Fronius Symo GEN24 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Type verification test sheet G98-2 Fronius Symo GEN24 6.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_7_0_EN_UK.pdf",
+                "bezeichnung": "Type verification test sheet G98-2 Fronius Symo GEN24 7.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_8.pdf",
+                "bezeichnung": "Type verification test sheet G98-2 Fronius Symo GEN24 8.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_2_Fronius_Symo_GEN24_9_0_EN_UK.pdf",
+                "bezeichnung": "Type verification test sheet G98-2 Fronius Symo GEN24 9.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_10.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 10.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_3_0_EN_UK.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 3.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_4.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 4.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_5_0_EN_UK.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 5.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_6.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 6.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_Type_verification_test_sheet_G98_NI_Fronius_Symo_GEN24_8_0_EN_UK.pdf",
+                "bezeichnung": "Type verification test sheet G98 NI Fronius Symo GEN24 8.0",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_MD_VFR%202019_Fronius_GEN24%20Plus_FR.pdf",
+                "bezeichnung": "Conformity VFR 2019 Fronius GEN24 Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Oversizing_Fronius_Symo_GEN24_30-120_SC_Plus_English_EN-English.pdf",
+                "bezeichnung": "Oversizing Fronius Symo GEN24 3.0-12.0 SC (Plus) English",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Safety_Disconnection_from_AC_Side_EN-English.pdf",
+                "bezeichnung": "Safety Disconnection from AC Side",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,EA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,FR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,EA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,FR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,DE.pdf",
+                "bezeichnung": "GEN24, Tauro and Verto Country Setup Menu",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0413,EA.pdf",
+                "bezeichnung": "GEN24, Tauro and Verto Country Setup Menu",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,EA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,FR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0492,IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 6 - 12 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,DE.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,EA.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,FR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0548,IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,DE.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EA.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FR.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,IT.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,2402.pdf",
+                "bezeichnung": "Fronius Symo GEN24",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Quick%20Guides/42,0410,3021.pdf",
+                "bezeichnung": "Fronius Verto Plus",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets%20myFronius/SE_Whitepaper_Application_Guide_NA_Protection_VDE-AR-N_41052026_DE_DE-German.pdf",
+                "bezeichnung": "Application Guide NA Protection VDE-AR-N 4105:2026 DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_FD_Advantages_SPD_Fronius_Inverters_DE.pdf",
+                "bezeichnung": "Advantages of Fronius inverters with optional DC SPD DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Backup_power_Solution_DE.pdf",
+                "bezeichnung": "SE Lösungsblatt Notstromlösungen DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Batterystorage_lg_PL.pdf",
+                "bezeichnung": "Solutionsheet Fronius battery storage LG",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_DE.pdf",
+                "bezeichnung": "Lösungsblatt Module Level Shutdown Tigo TS4",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_MLSD_Tigo-TS4_EN.pdf",
+                "bezeichnung": "Solutionsheet Module Level Shutdown Tigo TS4",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Notification_of_SPD_triggering_DE.pdf",
+                "bezeichnung": "Lösungsblatt Anzeige einer Auslösung der Überspannungseinrichtungen (SPDs)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_DE.pdf",
+                "bezeichnung": "Lösungsblatt Optimierer BRC M500",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Optimizer_BRC-M500_EN.pdf",
+                "bezeichnung": "Solutionsheet Optimizer BRC M500",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_SOLS_Sectorcoupling_DE.pdf",
+                "bezeichnung": "Solutionsheet Sector coupling DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_Battery_storage_Fronius_Reserva_EN-AUS_EN-English.pdf",
+                "bezeichnung": "Battery storage Fronius Reserva EN-AUS",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_Fronius_MicroGrid_DE_DE-German.pdf",
+                "bezeichnung": "SE Lösungsblatt Fronius MicroGrid DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Solution%20Sheets/SE_Solution_Sheet_SE_Solutionsheet_PV_Genset_solution_DE_DE-German.pdf",
+                "bezeichnung": "SE Lösungsblatt PV-Genset Lösung  DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20and%20Conditions/SE_TERMS_Conditions_Fronius_Symo_GEN24_Cashback-Promotion_2024_DE_AT.pdf",
+                "bezeichnung": "Terms and conditions Fronius Symo GEN24 Cashback promotion",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20and%20Conditions/SE_TERMS_Conditions_Fronius_Symo_GEN24_Cashback-Promotion_2024_DE_CH.pdf",
+                "bezeichnung": "Terms and conditions Fronius Symo GEN24 Cashback promotion",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20and%20Conditions/SE_TERMS_Conditions_Fronius_Symo_GEN24_Cashback-Promotion_2024_DE_DE.pdf",
+                "bezeichnung": "Terms and conditions Fronius Symo GEN24 Cashback promotion",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_DE.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (DE)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_FR.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (FR)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_Battery_IT.pdf",
+                "bezeichnung": "Garantiebedingungen Batterie (IT)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_DE.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (DE)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_FR.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (FR)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Terms%20of%20Warranties/SE_ToW_IT.pdf",
+                "bezeichnung": "Garantiebedingungen Wechselrichter und Zubehör (IT)",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Active_vs_Passive_Cooling_DE.pdf",
+                "bezeichnung": "Whitepaper Active vs Passive Cooling of Power Electronics DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Active_vs_Passive_Cooling_EN.pdf",
+                "bezeichnung": "Whitepaper Active vs Passive Cooling of Power Electronics EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Backup_power_Fronius_GEN24_Plus_DE.pdf",
+                "bezeichnung": "Commissioning Backup Power on Fronius GEN24 Plus inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Backup_power_Fronius_GEN24_Plus_EN.pdf",
+                "bezeichnung": "Commissioning Backup Power on Fronius GEN24 Plus inverters",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Energyflowmanagement_Fronius_GEN24_DE.pdf",
+                "bezeichnung": "Whitepaper Energy Flow Management using the 4 digital Outputs with Fronius GEN24 DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Energyflowmanagement_Fronius_GEN24_EN.pdf",
+                "bezeichnung": "Whitepaper Energy Flow Management using the 4 digital Outputs with Fronius GEN24 EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Fronius_GEN24_Plus_PV_Point_DE.pdf",
+                "bezeichnung": "Whitepaper Application Guide PV Point Fronius GEN24 DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Fronius_GEN24_Plus_PV_Point_EN.pdf",
+                "bezeichnung": "Whitepaper Application Guide PV Point Fronius GEN24 EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_GEN24_and_high_current_modules_DE.pdf",
+                "bezeichnung": "Whitepaper Economic system design with Fronius GEN24 Plus and high current PV-modules DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_GEN24_and_high_current_modules_EN.pdf",
+                "bezeichnung": "Whitepaper Economic system design with Fronius GEN24 Plus and high current PV-modules EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Impact_of_Shading_on_a_PV_System_EN.pdf",
+                "bezeichnung": "Whitepaper Impact of Shading on a PV System EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_LCA_GEN24_Plus_DE.pdf",
+                "bezeichnung": "Whitepaper LCA Fronius GEN24 DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_LCA_GEN24_Plus_EN.pdf",
+                "bezeichnung": "Whitepaper LCA Fronius GEN24 EN",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Time_Of_Use_Hybrid_Inverters_DE.pdf",
+                "bezeichnung": "Whitepaper Time-of-use settings with Fronius hybrid inverter DE",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Whitepaper/SE_WP_Time_Of_Use_Hybrid_Inverters_EN.pdf",
+                "bezeichnung": "Whitepaper Time-of-use settings with Fronius hybrid inverter EN",
+                "typ": "UPDATE"
+            }
+        ]
+    },
+    {
         "datum": "01.12.2026 09:32",
         "funde": [
             {
@@ -4640,10 +5775,6 @@
     },
     {
         "datum": "08.11.2026 15:48",
-        "funde": []
-    },
-    {
-        "datum": "07.11.2026 15:43",
         "funde": []
     }
 ]
