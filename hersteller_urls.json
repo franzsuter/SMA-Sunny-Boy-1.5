@@ -1,29 +1,50 @@
 {
-  "exportedAt": "2026-11-29T16:24:35.943Z",
+  "exportedAt": "2026-12-01T10:25:12.886Z",
   "hinweis": "Diese Datei einfach ins Hauptverzeichnis deines GitHub-Repos (franzsuter/SMA-Sunny-Boy-1.5) hochladen – scraper.py liest alle SMA-URLs automatisch mit ein.",
-  "sma_urls": [],
+  "sma_urls": [
+    "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
+    "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy#downloads"
+  ],
   "hersteller_urls": {
     "Fronius": [
       "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24-plus/fronius-symo-gen24-12-0-plus-sc",
-      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
       "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
-      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24/fronius-symo-gen24-12-0-sc",
-      "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
-      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+      "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-6-plus-sc",
+      "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-0-plus-sc",
+      "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-6-sc",
+      "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-0-sc",
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-p",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-p",
+      "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-d",
+      "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-d"
     ],
-    "Sungrow": [
-      "https://www.sungrowpower.com/de/de/c-i-sgcx-p3",
-      "https://support.sungrowpower.com/ProductResources?type=0"
+    "SMA": [
+      "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
+      "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy#downloads"
+    ],
+    "www.solaredge.com": [
+      "https://www.solaredge.com/de/produkte/eigenheim/wechselrichter/solaredge-home-hub-wechselrichter"
+    ],
+    "Sunwoda": [
+      "https://de.sunwodaenergy.com/inverter/suness-power.html"
     ]
   },
   "alle_urls": [
     "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24-plus/fronius-symo-gen24-12-0-plus-sc",
-    "https://www.sungrowpower.com/de/de/c-i-sgcx-p3",
-    "https://support.sungrowpower.com/ProductResources?type=0",
-    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+    "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy",
+    "https://www.sma.de/produkte/hybrid-wechselrichter/sunny-tripower-smart-energy#downloads",
     "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
-    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-symo-gen24/fronius-symo-gen24-12-0-sc",
-    "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
-    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc",
+    "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-6-plus-sc",
+    "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-plus-sc/primo-gen24-3-0-plus-sc",
+    "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-6-sc",
+    "https://www.fronius.com/de/help-center/solar-energie/products/solarwechselrichter/gen24/primo-gen24-sc/primo-gen24-3-0-sc",
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-p",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-p",
+    "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-d",
+    "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-d",
+    "https://www.solaredge.com/de/produkte/eigenheim/wechselrichter/solaredge-home-hub-wechselrichter",
+    "https://de.sunwodaenergy.com/inverter/suness-power.html"
   ]
 }
