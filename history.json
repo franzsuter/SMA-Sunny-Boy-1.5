@@ -1,5 +1,9 @@
 [
     {
+        "datum": "01.12.2026 13:02",
+        "funde": []
+    },
+    {
         "datum": "01.12.2026 10:27",
         "funde": []
     },
@@ -396,20 +400,5 @@
     {
         "datum": "12.11.2026 16:37",
         "funde": []
-    },
-    {
-        "datum": "10.11.2026 16:09",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/ZE-HK-MPPT-SB-STP-de-22.pdf",
-                "bezeichnung": "ZE-HK-MPPT-SB-STP-de-22.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/ZE-HK-MPPT-SB-STP-en-22.pdf",
-                "bezeichnung": "ZE-HK-MPPT-SB-STP-en-22.pdf",
-                "typ": "NEU"
-            }
-        ]
     }
 ]
