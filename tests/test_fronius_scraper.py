@@ -83,6 +83,31 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(len(data), 2)
         self.assertEqual(fetch.call_args.args[1]['searchword'], 'Verto Plus')
 
+    def test_single_page_null_pagination_succeeds(self):
+        source = 'https://shop.fronius.com/de_DE/verto-4-210-422/?searchword=Verto+17.5'
+        single_null = json.dumps({
+            'general': {'usedSearchWord': 'Verto 17.5'},
+            monitor.DEPARTMENT: {
+                'downloads': {
+                    'numberOfHits': 2,
+                    'numberOfPages': None,
+                    'page': None,
+                    'results': [row('v17_a.pdf'), row('v17_b.pdf')],
+                }
+            }
+        })
+        fetch = Mock(side_effect=[HTML, response([row()]), single_null])
+        data = monitor.collect_documents(fetch, extra_urls=[source])
+        self.assertEqual(len(data), 3)
+
+    def test_spd_fallback_reaches_series_name(self):
+        source = 'https://shop.fronius.com/de_DE/verto-4-210-402/?searchword=Verto+27.0+SPD+1%2B2'
+        no_hits = json.dumps({monitor.DEPARTMENT: {'numberOfHits': 0, 'downloads': None}})
+        fetch = Mock(side_effect=[HTML, response([row()]), no_hits, no_hits, response([row('verto_all.pdf')])])
+        data = monitor.collect_documents(fetch, extra_urls=[source])
+        self.assertEqual(len(data), 2)
+        self.assertEqual(fetch.call_args.args[1]['searchword'], 'Verto')
+
 
 class PersistenceTests(unittest.TestCase):
     def setUp(self):
