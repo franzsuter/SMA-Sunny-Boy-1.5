@@ -66,6 +66,23 @@ class CatalogueTests(unittest.TestCase):
         with self.assertRaises(monitor.ScanError):
             monitor.collect_documents(Mock(return_value='<html>No Next data</html>'))
 
+    def test_extra_query_keeps_documents_with_null_language(self):
+        source = monitor.BASE_URL + '/produkt?searchword=GEN24'
+        fetch = Mock(side_effect=[HTML, response([row()]),
+                                 response([dict(row('extra.pdf'), language=None)])])
+        data = monitor.collect_documents(fetch, extra_urls=[source])
+        extra = data[monitor.BASE_URL + '/~/downloads/Solar%20Energy/extra.pdf']
+        self.assertEqual(extra['Sprache'], '')
+        self.assertEqual(extra['Quellen'], [source])
+
+    def test_zero_hits_without_downloads_still_allows_series_fallback(self):
+        source = monitor.BASE_URL + '/produkt?searchword=Verto+33.3+Plus'
+        no_hits = json.dumps({monitor.DEPARTMENT: {'numberOfHits': 0}})
+        fetch = Mock(side_effect=[HTML, response([row()]), no_hits, response([row('verto.pdf')])])
+        data = monitor.collect_documents(fetch, extra_urls=[source])
+        self.assertEqual(len(data), 2)
+        self.assertEqual(fetch.call_args.args[1]['searchword'], 'Verto Plus')
+
 
 class PersistenceTests(unittest.TestCase):
     def setUp(self):
@@ -115,6 +132,41 @@ class PersistenceTests(unittest.TestCase):
         self.assertFalse((self.path / monitor.DATA_FILE).exists())
         self.assertFalse((self.path / monitor.HISTORY_FILE).exists())
         self.assertFalse(monitor.load_json(self.path / monitor.STATUS_FILE, {})['ok'])
+
+    def test_failed_extra_query_preserves_snapshot_and_history(self):
+        source = monitor.BASE_URL + '/produkt?searchword=GEN24'
+        (self.path / monitor.HERSTELLER_URLS_FILE).write_text(json.dumps([source]), encoding='utf-8')
+        main = response([row()])
+        extra = response([row('extra.pdf')])
+        monitor.run(self.path, Mock(side_effect=[HTML, main, extra]))
+        before = {name: (self.path / name).read_bytes() for name in [monitor.DATA_FILE, monitor.HISTORY_FILE]}
+        last_success = monitor.load_json(self.path / monitor.STATUS_FILE, {})['letzter_erfolg']
+
+        for replies in [
+            [OSError('network unavailable')],
+            [response([row('extra.pdf')], pages=2, total=2), response([], page=2, pages=2, total=2)],
+            [response([row('extra.pdf')], total=2)],
+        ]:
+            with self.subTest(replies=replies):
+                with self.assertRaisesRegex(monitor.ScanError, 'Zusatz-Abfrage fehlgeschlagen'):
+                    monitor.run(self.path, Mock(side_effect=[HTML, main] + replies))
+                for name, content in before.items():
+                    self.assertEqual((self.path / name).read_bytes(), content)
+                status = monitor.load_json(self.path / monitor.STATUS_FILE, {})
+                self.assertFalse(status['ok'])
+                self.assertEqual(status['letzter_erfolg'], last_success)
+
+    def test_invalid_extra_config_records_failure(self):
+        monitor.run(self.path, Mock(side_effect=[HTML, response([row()])]))
+        last_success = monitor.load_json(self.path / monitor.STATUS_FILE, {})['letzter_erfolg']
+        (self.path / monitor.HERSTELLER_URLS_FILE).write_text('{', encoding='utf-8')
+        fetch = Mock()
+        with self.assertRaises(json.JSONDecodeError):
+            monitor.run(self.path, fetch)
+        fetch.assert_not_called()
+        status = monitor.load_json(self.path / monitor.STATUS_FILE, {})
+        self.assertFalse(status['ok'])
+        self.assertEqual(status['letzter_erfolg'], last_success)
 
 
 if __name__ == '__main__':

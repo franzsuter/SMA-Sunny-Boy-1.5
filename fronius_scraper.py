@@ -191,15 +191,21 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
     expected = None
     pages = None
     page = 1
+    rows_seen = 0
     while True:
         try:
             response = json.loads(fetch(API_URL, payload_for(item_id, page, searchword=searchword)))
             if strict and response['general']['usedSearchWord'] != searchword:
                 raise ValueError('Wrong product query')
-            downloads = response[DEPARTMENT]['downloads']
+            department = response[DEPARTMENT]
+            if (not strict and page == 1 and 'downloads' not in department
+                    and type(department.get('numberOfHits')) is int
+                    and department['numberOfHits'] == 0):
+                return {}
+            downloads = department['downloads']
             total, count = downloads['numberOfHits'], downloads['numberOfPages']
             rows = downloads['results']
-            if not strict and (total == 0 or not rows):
+            if not strict and page == 1 and type(total) is int and total == 0 and rows == []:
                 return {}
             if (type(total) is not int or total <= 0 or type(count) is not int
                     or not 1 <= count <= 100 or downloads['page'] != page
@@ -209,6 +215,7 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
                 expected, pages = total, count
             elif (total, count) != (expected, pages):
                 raise ValueError('Result count changed during pagination')
+            rows_seen += len(rows)
             for row in rows:
                 try:
                     url = download_url(row['link'])
@@ -221,9 +228,12 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
                     raise ValueError('Missing title')
                 document = {'Titel': title.strip(), 'Link': url}
                 for source, target in [('type', 'Dokumenttyp'), ('language', 'Sprache'), ('size', 'Groesse')]:
-                    if not isinstance(row[source], str):
+                    value = row[source]
+                    if source == 'language' and value is None:
+                        value = ''
+                    if not isinstance(value, str):
                         raise ValueError('Invalid document metadata')
-                    document[target] = row[source]
+                    document[target] = value
                 if type(row['acceptAGB']) is not bool:
                     raise ValueError('Invalid download protection flag')
                 document['Geschuetzt'] = row['acceptAGB']
@@ -239,8 +249,8 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
         if page == pages:
             break
         page += 1
-    if strict and len(documents) != expected:
-        raise ScanError(f'Unvollständiger Scan: {len(documents)} von {expected} Dokumenten.')
+    if rows_seen != expected:
+        raise ScanError(f'Unvollständiger Scan: {rows_seen} von {expected} Suchtreffern.')
     return documents
 
 
@@ -251,8 +261,7 @@ def collect_documents(fetch=request, extra_urls=None):
     for url in (extra_urls or []):
         searchword = extract_searchword_from_url(url, fetch=fetch)
         if not searchword:
-            print(f'⚠️ Kein Suchbegriff aus {url} ermittelbar – übersprungen.')
-            continue
+            raise ScanError(f'Kein Suchbegriff aus {url} ermittelbar.')
         print(f'   Fronius Zusatz-Abfrage für "{searchword}" ({url})...')
         try:
             extra_docs = collect_for_searchword(fetch, item_id, searchword, source_url=url, strict=False)
@@ -262,17 +271,17 @@ def collect_documents(fetch=request, extra_urls=None):
                 if fallback_sw and fallback_sw != searchword:
                     print(f'   => 0 Treffer für "{searchword}", versuche Serienname "{fallback_sw}"...')
                     extra_docs = collect_for_searchword(fetch, item_id, fallback_sw, source_url=url, strict=False)
-            print(f'   => {len(extra_docs)} Dokumente gefunden.')
-            for doc_url, doc in extra_docs.items():
-                if doc_url in documents:
-                    existing_sources = set(documents[doc_url].get('Quellen', []))
-                    existing_sources.update(doc.get('Quellen', []))
-                    if existing_sources:
-                        documents[doc_url]['Quellen'] = sorted(existing_sources)
-                else:
-                    documents[doc_url] = doc
-        except Exception as exc:
-            print(f'⚠️ Fehler bei Fronius Zusatz-Abfrage ({url}): {exc}')
+        except (ScanError, OSError) as exc:
+            raise ScanError(f'Fronius Zusatz-Abfrage fehlgeschlagen ({url}): {exc}') from exc
+        print(f'   => {len(extra_docs)} Dokumente gefunden.')
+        for doc_url, doc in extra_docs.items():
+            if doc_url in documents:
+                existing_sources = set(documents[doc_url].get('Quellen', []))
+                existing_sources.update(doc.get('Quellen', []))
+                if existing_sources:
+                    documents[doc_url]['Quellen'] = sorted(existing_sources)
+            else:
+                documents[doc_url] = doc
 
     return dict(sorted(documents.items()))
 
@@ -516,8 +525,8 @@ def run(directory, fetch=request):
     directory.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(ZoneInfo('Europe/Zurich')).strftime('%d.%m.%Y %H:%M')
     previous_status = load_json(directory / STATUS_FILE, {})
-    extra_urls = load_fronius_urls(directory)
     try:
+        extra_urls = load_fronius_urls(directory)
         documents = collect_documents(fetch, extra_urls=extra_urls) if extra_urls else collect_documents(fetch)
         if fetch is request:
             add_warranty_documents(documents)
