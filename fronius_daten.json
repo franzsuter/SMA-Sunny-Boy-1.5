@@ -1008,7 +1008,13 @@
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
-        ]
+        ],
+        "PDF_Info": {
+            "Erstellungsdatum": "2026-08-14",
+            "Aenderungsdatum": "2026-08-17",
+            "Seiten": 26,
+            "Deckblatt_Auszug": "ID: 395711 1 / 26 EU-KONFORMITÄTSERKLÄRUNG (DE) Die Firma FRONIUS INTERNATIONAL GMBH Froniusstraße 1, 4643 Pettenbach, AUSTRIA Erklärt in alleiniger Verantwortung, dass folgendes Produkt auf welches sich diese Erklärung bezieht: Produktbezeichnung: Packaging GEN24 L Artikelnummer: 4,210,146 | 4,210,146,002 | 4,210,146A | 4,210,147 | 4,210,147,002 | 4,210,147A | 4,210,153A | 4,2"
+        }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_S_MULTI.pdf": {
         "Titel": "EU-DECLARATION OF CONFORMITY Packaging GEN24 S",
@@ -1016,7 +1022,13 @@
         "Dokumenttyp": "Declaration of Conformity",
         "Sprache": "multi",
         "Groesse": "5,6 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "PDF_Info": {
+            "Erstellungsdatum": "2026-08-14",
+            "Aenderungsdatum": "2026-08-17",
+            "Seiten": 26,
+            "Deckblatt_Auszug": "ID: 395709 1 / 26 EU-KONFORMITÄTSERKLÄRUNG (DE) Die Firma FRONIUS INTERNATIONAL GMBH Froniusstraße 1, 4643 Pettenbach, AUSTRIA Erklärt in alleiniger Verantwortung, dass folgendes Produkt auf welches sich diese Erklärung bezieht: Produktbezeichnung: Packaging GEN24 S Artikelnummer: 4,210,047 | 4,210,140A | 4,210,141A | 4,210,142A | 4,210,143A | 4,210,144A | 4,210,145A | 4,210,15"
+        }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_Plus_SC_5K_MULTI.pdf": {
         "Titel": "EU-DECLARATION OF CONFORMITY Symo GEN24 3.0/4.0/5.0 Plus SC",
@@ -1024,7 +1036,14 @@
         "Dokumenttyp": "Declaration of Conformity",
         "Sprache": "multi",
         "Groesse": "6,1 MB",
-        "Geschuetzt": false
+        "Geschuetzt": false,
+        "PDF_Info": {
+            "Erstellungsdatum": "2025-07-31",
+            "Aenderungsdatum": "2025-08-01",
+            "Seiten": 50,
+            "Deckblatt_Auszug": "ID: 357156 1 / 50 EU-KONFORMITÄTSERKLÄRUNG (DE) Die Firma FRONIUS INTERNATIONAL GMBH Froniusstraße 1, 4643 Pettenbach, AUSTRIA Erklärt in alleiniger Verantwortung, dass folgendes Produkt auf welches sich diese Erklärung bezieht: Produktbezeichnung: Symo GEN24 3.0/4.0/5.0 Plus SC Produkt mit integrierter Batterie Gerätebatterie Artikelnummer: 4,210,190,002 | 4,210,191,002 | 4,21",
+            "Version": "V1.2"
+        }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_SC_12K_MULTI.pdf": {
         "Titel": "EU-DECLARATION OF CONFORMITY Symo GEN24 6.0/8.0/10.0/12.0 (Plus) SC",
@@ -1036,7 +1055,14 @@
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
-        ]
+        ],
+        "PDF_Info": {
+            "Erstellungsdatum": "2025-07-31",
+            "Aenderungsdatum": "2025-08-01",
+            "Seiten": 50,
+            "Deckblatt_Auszug": "ID: 343703 1 / 50 EU-KONFORMITÄTSERKLÄRUNG (DE) Die Firma FRONIUS INTERNATIONAL GMBH Froniusstraße 1, 4643 Pettenbach, AUSTRIA Erklärt in alleiniger Verantwortung, dass folgendes Produkt auf welches sich diese Erklärung bezieht: Produktbezeichnung: Symo GEN24 6.0/8.0/10.0/12.0 (Plus) SC Artikelnummer: 4,210,183 | 4,210,183,002 | 4,210,183,002,95 | 4,210,183,95 | 4,210,185 | 4,2",
+            "Version": "V1.2"
+        }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Flyer/SE_FLY_Sales_Arguments_ES.pdf": {
         "Titel": "Sales Arguments ES",
@@ -1102,7 +1128,14 @@
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-8-0-plus-sc",
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/symo-gen24-plus-sc/symo-gen24-6-0-plus-sc"
-        ]
+        ],
+        "PDF_Info": {
+            "Erstellungsdatum": "2026-11-01",
+            "Aenderungsdatum": "2026-11-01",
+            "Seiten": 1,
+            "Deckblatt_Auszug": "Information Class: Public Wels, 01.11.2026 Safety Disconnection from AC Side Fronius International GmbH Hereby confirms that the inverters listed below fulfil the AC disconnection requirements of CEI 0-21 and/or CEI 0-16: − Fronius Primo GEN24 (Plus) 3.0 – 10.0 (SC) − Fronius Symo GEN24 (Plus) 3.0 – 12.0 (SC) − Fronius Symo 3.0-3-M – 20.0-3-M − Fronius Symo Advanced 10.0-3-M – ",
+            "Ausgabedatum": "01.11.2026"
+        }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0315,BG.pdf": {
         "Titel": "Fronius Symo GEN24 6 - 10 kW Plus/Symo GEN24 6-12 kW Plus SC",
@@ -1499,7 +1532,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,ES.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "ES",
-        "Groesse": "23,3 MB",
+        "Groesse": "23,4 MB",
         "Geschuetzt": false
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,ET.pdf": {
@@ -1556,16 +1589,16 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,IT.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "IT",
-        "Groesse": "23,3 MB",
+        "Groesse": "23,4 MB",
         "Geschuetzt": false,
         "PDF_Info": {
-            "Erstellungsdatum": "2026-09-21",
-            "Aenderungsdatum": "2026-09-21",
+            "Erstellungsdatum": "2026-11-30",
+            "Aenderungsdatum": "2026-11-30",
             "Seiten": 228,
-            "Deckblatt_Auszug": "Operating Instructions Fronius Symo GEN24 3.0/3.0 Plus/3.0 SC/3.0 Plus SC 4.0/4.0 Plus/4.0 SC/4.0 Plus SC 5.0/5.0 Plus/5.0 SC/5.0 Plus SC 42,0426,0388,IT 042-21092026 IT Istruzioni per l'uso",
+            "Deckblatt_Auszug": "Operating Instructions Fronius Symo GEN24 3.0/3.0 Plus/3.0 SC/3.0 Plus SC 4.0/4.0 Plus/4.0 SC/4.0 Plus SC 5.0/5.0 Plus/5.0 SC/5.0 Plus SC 42,0426,0388,IT 043-30112026 IT Istruzioni per l'uso",
             "Dokumentnummer": "42,0426,0388,IT",
-            "Version": "042-21092026",
-            "Ausgabedatum": "21.09.2026"
+            "Version": "043-30112026",
+            "Ausgabedatum": "30.11.2026"
         }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LT.pdf": {
@@ -1573,7 +1606,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LT.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "LT",
-        "Groesse": "23,3 MB",
+        "Groesse": "23,4 MB",
         "Geschuetzt": false
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LV.pdf": {
@@ -1589,7 +1622,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,NL.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "NL",
-        "Groesse": "23,3 MB",
+        "Groesse": "23,4 MB",
         "Geschuetzt": false
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,PL.pdf": {
@@ -1613,7 +1646,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,RO.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "RO",
-        "Groesse": "23,4 MB",
+        "Groesse": "23,3 MB",
         "Geschuetzt": false
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,SK.pdf": {
@@ -1645,7 +1678,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,TR.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "TR",
-        "Groesse": "23,4 MB",
+        "Groesse": "23,5 MB",
         "Geschuetzt": false
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,UK.pdf": {
@@ -2344,20 +2377,20 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EA.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "EN",
-        "Groesse": "12 MB",
+        "Groesse": "12,1 MB",
         "Geschuetzt": false,
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-verto-plus/verto-33-3-plus"
         ],
         "PDF_Info": {
-            "Erstellungsdatum": "2026-09-22",
-            "Aenderungsdatum": "2026-09-22",
+            "Erstellungsdatum": "2026-11-30",
+            "Aenderungsdatum": "2026-11-30",
             "Seiten": 200,
-            "Deckblatt_Auszug": "Operating Instructions Fronius Verto 15.0 Plus / 17.5 Plus 20.0 Plus / 25.0 Plus 30.0 Plus / 33.3 Plus 42,0426,0552,EA 018-22092026 EN Operating Instructions",
+            "Deckblatt_Auszug": "Operating Instructions Fronius Verto 15.0 Plus / 17.5 Plus 20.0 Plus / 25.0 Plus 30.0 Plus / 33.3 Plus 42,0426,0552,EA 019-30112026 EN Operating Instructions",
             "Dokumentnummer": "42,0426,0552,EA",
-            "Version": "018-22092026",
-            "Ausgabedatum": "22.09.2026"
+            "Version": "019-30112026",
+            "Ausgabedatum": "30.11.2026"
         }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EL.pdf": {
@@ -2389,7 +2422,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ET.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "ET",
-        "Groesse": "12 MB",
+        "Groesse": "12,1 MB",
         "Geschuetzt": false,
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",
@@ -2401,7 +2434,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FI.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "FI",
-        "Groesse": "12 MB",
+        "Groesse": "12,1 MB",
         "Geschuetzt": false,
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/gewerbe-industrie/produkte-loesungen/verto-plus-leistungsstarker-wechselrichter",

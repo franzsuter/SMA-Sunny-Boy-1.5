@@ -1,5 +1,80 @@
 [
     {
+        "datum": "01.12.2026 08:36",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_L_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Packaging GEN24 L",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_CE_Declaration_of_Conformity_Packaging_GEN24_S_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Packaging GEN24 S",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_Plus_SC_5K_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Symo GEN24 3.0/4.0/5.0 Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Declaration%20of%20Conformity/SE_EC_Declaration_of_Conformity_Symo_GEN24_SC_12K_MULTI.pdf",
+                "bezeichnung": "EU-DECLARATION OF CONFORMITY Symo GEN24 6.0/8.0/10.0/12.0 (Plus) SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Manufacturer%20Declarations/SE_Manufacturers_Declaration_Safety_Disconnection_from_AC_Side_EN-English.pdf",
+                "bezeichnung": "Safety Disconnection from AC Side",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,ES.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,IT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,LT.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,NL.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,RO.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0388,TR.pdf",
+                "bezeichnung": "Fronius Symo GEN24 3 - 5 kW Plus/Symo GEN24 3-5 kW Plus SC",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,EA.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,ET.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0552,FI.pdf",
+                "bezeichnung": "Fronius Verto Plus 15 - 33.3 kW",
+                "typ": "UPDATE"
+            }
+        ]
+    },
+    {
         "datum": "30.11.2026 21:53",
         "funde": [
             {
@@ -2808,10 +2883,6 @@
     },
     {
         "datum": "06.11.2026 16:43",
-        "funde": []
-    },
-    {
-        "datum": "05.11.2026 17:12",
         "funde": []
     }
 ]

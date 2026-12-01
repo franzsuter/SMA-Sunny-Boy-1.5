@@ -1,5 +1,9 @@
 [
     {
+        "datum": "01.12.2026 07:36",
+        "funde": []
+    },
+    {
         "datum": "30.11.2026 20:53",
         "funde": []
     },
@@ -407,30 +411,5 @@
     {
         "datum": "06.11.2026 15:43",
         "funde": []
-    },
-    {
-        "datum": "05.11.2026 16:12",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/HK_Measurement-de-12.pdf",
-                "bezeichnung": "HK_Measurement-de-12.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/HK_Measurement-en-12.pdf",
-                "bezeichnung": "HK_Measurement-en-12.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/SB_STP-Diagnosefunktion-TI-de-14.pdf",
-                "bezeichnung": "SB_STP-Diagnosefunktion-TI-de-14.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/SB_STP-Diagnosefunktion-TI-en-14.pdf",
-                "bezeichnung": "SB_STP-Diagnosefunktion-TI-en-14.pdf",
-                "typ": "NEU"
-            }
-        ]
     }
 ]
