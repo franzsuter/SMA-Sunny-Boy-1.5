@@ -199,17 +199,24 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
             if strict and response['general']['usedSearchWord'] != searchword:
                 raise ValueError('Wrong product query')
             department = response[DEPARTMENT]
-            if (not strict and page == 1 and 'downloads' not in department
-                    and type(department.get('numberOfHits')) is int
-                    and department['numberOfHits'] == 0):
+            if (not strict and page == 1
+                    and (department.get('downloads') is None)
+                    and department.get('numberOfHits') in (0, None)):
                 return {}
             downloads = department['downloads']
             total, count = downloads['numberOfHits'], downloads['numberOfPages']
             rows = downloads['results']
-            if not strict and page == 1 and type(total) is int and total == 0 and rows == []:
+            if not strict and page == 1 and total in (0, None) and rows in ([], None):
                 return {}
+            page_num = downloads.get('page')
+            if (not strict and page == 1 and type(total) is int and total > 0
+                    and isinstance(rows, list) and len(rows) == total):
+                if count is None:
+                    count = 1
+                if page_num is None:
+                    page_num = 1
             if (type(total) is not int or total <= 0 or type(count) is not int
-                    or not 1 <= count <= 100 or downloads['page'] != page
+                    or not 1 <= count <= 100 or page_num != page
                     or not isinstance(rows, list) or not rows):
                 raise ValueError('Empty or invalid result page')
             if expected is None:
@@ -230,7 +237,7 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
                 document = {'Titel': title.strip(), 'Link': url}
                 for source, target in [('type', 'Dokumenttyp'), ('language', 'Sprache'), ('size', 'Groesse')]:
                     value = row[source]
-                    if source == 'language' and value is None:
+                    if value is None and (source == 'language' or not strict):
                         value = ''
                     if not isinstance(value, str):
                         raise ValueError('Invalid document metadata')
@@ -258,6 +265,13 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
 def collect_documents(fetch=request, extra_urls=None):
     item_id = route_id(fetch(SEARCH_URL))
     documents = collect_for_searchword(fetch, item_id, ARTICLE_NUMBER, strict=True)
+    query_cache = {}
+
+    def cached_extra_query(sw):
+        key = sw.strip().lower()
+        if key not in query_cache:
+            query_cache[key] = collect_for_searchword(fetch, item_id, sw, source_url=None, strict=False)
+        return query_cache[key]
 
     for url in (extra_urls or []):
         searchword = extract_searchword_from_url(url, fetch=fetch)
@@ -265,24 +279,33 @@ def collect_documents(fetch=request, extra_urls=None):
             raise ScanError(f'Kein Suchbegriff aus {url} ermittelbar.')
         print(f'   Fronius Zusatz-Abfrage für "{searchword}" ({url})...')
         try:
-            extra_docs = collect_for_searchword(fetch, item_id, searchword, source_url=url, strict=False)
-            # Fallback: falls spezifische Leistung (z. B. "Verto 33.3 Plus") 0 Treffer liefert, Serienname probieren
+            extra_docs = cached_extra_query(searchword)
+            # Fallback 1: spezifische Leistung entfernen (z. B. "Verto 33.3 Plus" -> "Verto Plus")
             if not extra_docs and re.search(r'\d', searchword):
                 fallback_sw = re.sub(r'\s+\d+(?:[.,]\d+)?\b', '', searchword).strip()
                 if fallback_sw and fallback_sw != searchword:
                     print(f'   => 0 Treffer für "{searchword}", versuche Serienname "{fallback_sw}"...')
-                    extra_docs = collect_for_searchword(fetch, item_id, fallback_sw, source_url=url, strict=False)
+                    extra_docs = cached_extra_query(fallback_sw)
+                # Fallback 2: Zusatzkürzel wie "SPD 1+2" entfernen (z. B. "Verto 27.0 SPD 1+2" -> "Verto")
+                if not extra_docs:
+                    fallback_sw2 = re.sub(r'\bSPD(?:\s*\d+\+\d+)?\b', '', searchword, flags=re.I)
+                    fallback_sw2 = re.sub(r'\s+\d+(?:[.,+]\d+)*\b', '', fallback_sw2)
+                    fallback_sw2 = ' '.join(fallback_sw2.split()).strip()
+                    if fallback_sw2 and fallback_sw2 not in (searchword, fallback_sw):
+                        print(f'   => 0 Treffer, versuche bereinigten Seriennamen "{fallback_sw2}"...')
+                        extra_docs = cached_extra_query(fallback_sw2)
         except (ScanError, OSError) as exc:
             raise ScanError(f'Fronius Zusatz-Abfrage fehlgeschlagen ({url}): {exc}') from exc
         print(f'   => {len(extra_docs)} Dokumente gefunden.')
         for doc_url, doc in extra_docs.items():
             if doc_url in documents:
                 existing_sources = set(documents[doc_url].get('Quellen', []))
-                existing_sources.update(doc.get('Quellen', []))
-                if existing_sources:
-                    documents[doc_url]['Quellen'] = sorted(existing_sources)
+                existing_sources.add(url)
+                documents[doc_url]['Quellen'] = sorted(existing_sources)
             else:
-                documents[doc_url] = doc
+                copy_doc = dict(doc)
+                copy_doc['Quellen'] = [url]
+                documents[doc_url] = copy_doc
 
     return dict(sorted(documents.items()))
 
