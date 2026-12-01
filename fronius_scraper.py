@@ -1,5 +1,6 @@
 """Monitor the GEN24 and optional hersteller_urls.json download catalogues using the website's own search API."""
 import argparse
+import hashlib
 import io
 import json
 import os
@@ -328,7 +329,9 @@ def extract_pdf_info_from_bytes(pdf_bytes, url='', last_modified='', etag=''):
     reader = PdfReader(io.BytesIO(pdf_bytes))
     meta = reader.metadata or {}
 
-    info = {}
+    info = {
+        'SHA256': hashlib.sha256(pdf_bytes).hexdigest(),
+    }
     if last_modified:
         info['Server_Datum'] = parse_http_date(last_modified) or last_modified
         info['_last_modified'] = last_modified
@@ -476,7 +479,7 @@ def enrich_documents_with_pdf_info(documents, old_documents):
             doc['Groesse'] = f'{content_len / (1024 * 1024):.1f} MB' if content_len >= 1024 * 1024 else f'{max(1, content_len // 1024)} KB'
 
         # Cache nutzen, wenn PDF bereits ausgelesen wurde und sich Größe/Header nicht geändert haben
-        if isinstance(old_info, dict) and old_info.get('Seiten'):
+        if isinstance(old_info, dict) and old_info.get('Seiten') and old_info.get('SHA256'):
             same_size = (not doc.get('Groesse')) or (old_doc.get('Groesse') == doc.get('Groesse'))
             same_lm = (not last_mod) or (old_info.get('_last_modified') == last_mod)
             same_etag = (not etag) or (old_info.get('_etag') == etag)
