@@ -210,7 +210,12 @@ def collect_for_searchword(fetch, item_id, searchword, source_url=None, strict=T
             elif (total, count) != (expected, pages):
                 raise ValueError('Result count changed during pagination')
             for row in rows:
-                url = download_url(row['link'])
+                try:
+                    url = download_url(row['link'])
+                except ScanError:
+                    if strict:
+                        raise
+                    continue
                 title = row['title']
                 if not isinstance(title, str) or not title.strip():
                     raise ValueError('Missing title')
