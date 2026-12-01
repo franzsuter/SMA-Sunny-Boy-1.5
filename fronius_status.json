@@ -1,6 +1,8 @@
 {
-    "ok": false,
-    "versuch": "01.12.2026 14:02",
-    "letzter_erfolg": "01.12.2026 11:27",
-    "fehler": "ScanError: Fronius Zusatz-Abfrage fehlgeschlagen (https://shop.fronius.com/de_DE/verto-4-210-422/): Ungültige oder unvollständige Suchantwort auf Seite 1."
+    "ok": true,
+    "versuch": "01.12.2026 14:24",
+    "letzter_erfolg": "01.12.2026 14:24",
+    "anzahl": 768,
+    "artikelnummer": "4,210,190,002",
+    "zusatz_urls": 22
 }
