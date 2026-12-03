@@ -1,5 +1,20 @@
 [
     {
+        "datum": "03.12.2026 10:52",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,DE.pdf",
+                "bezeichnung": "Fronius Tauro, Fronius Tauro Eco",
+                "typ": "UPDATE"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,EA.pdf",
+                "bezeichnung": "Fronius Tauro, Fronius Tauro Eco",
+                "typ": "UPDATE"
+            }
+        ]
+    },
+    {
         "datum": "02.12.2026 06:27",
         "funde": []
     },
@@ -11239,10 +11254,6 @@
     },
     {
         "datum": "15.11.2026 16:25",
-        "funde": []
-    },
-    {
-        "datum": "14.11.2026 15:49",
         "funde": []
     }
 ]

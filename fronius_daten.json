@@ -8367,7 +8367,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,DE.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "DE",
-        "Groesse": "17,7 MB",
+        "Groesse": "17,8 MB",
         "Geschuetzt": false,
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-d",
@@ -8376,14 +8376,14 @@
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-p"
         ],
         "PDF_Info": {
-            "SHA256": "65e9071dada472d092cf4242b29cca6c4b8990e501770eb100327a78f3e134d6",
-            "Erstellungsdatum": "2026-11-30",
-            "Aenderungsdatum": "2026-11-30",
+            "SHA256": "1bcf4eba9c5c88fbd4b8eeb96ce94df7ef6f45a51f2b3adf377557dfe67f3f1c",
+            "Erstellungsdatum": "2026-12-02",
+            "Aenderungsdatum": "2026-12-02",
             "Seiten": 124,
-            "Deckblatt_Auszug": "Operating Instructions Fronius Tauro 50-3 Fronius Tauro ECO 50-3 Fronius Tauro ECO 99-3 Fronius Tauro ECO 100-3 42,0426,0307,DE 041-30112026 DE Bedienungsanleitung",
+            "Deckblatt_Auszug": "Operating Instructions Fronius Tauro 50-3 Fronius Tauro ECO 50-3 Fronius Tauro ECO 99-3 Fronius Tauro ECO 100-3 42,0426,0307,DE 042-02122026 DE Bedienungsanleitung",
             "Dokumentnummer": "42,0426,0307,DE",
-            "Version": "041-30112026",
-            "Ausgabedatum": "30.11.2026"
+            "Version": "042-02122026",
+            "Ausgabedatum": "02.12.2026"
         }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,EA.pdf": {
@@ -8391,7 +8391,7 @@
         "Link": "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,EA.pdf",
         "Dokumenttyp": "Operating Instruction",
         "Sprache": "EN",
-        "Groesse": "17,7 MB",
+        "Groesse": "17,8 MB",
         "Geschuetzt": false,
         "Quellen": [
             "https://www.fronius.com/de-ch/switzerland/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro-eco/tauro-eco-50-3-d",
@@ -8400,14 +8400,14 @@
             "https://www.fronius.com/de-de/germany/solarenergie/installateure-partner/technische-daten/alle-produkte/wechselrichter/fronius-tauro/tauro-50-3-p"
         ],
         "PDF_Info": {
-            "SHA256": "08664c77f2bdffc2907d2e08770438daa1216d900a51270f3abd63264780e1d2",
-            "Erstellungsdatum": "2026-11-30",
-            "Aenderungsdatum": "2026-11-30",
+            "SHA256": "d178c082cfcb10a2e50f0c81718435b40f1a31ff95cb3a858dd14523382b2c49",
+            "Erstellungsdatum": "2026-12-02",
+            "Aenderungsdatum": "2026-12-02",
             "Seiten": 124,
-            "Deckblatt_Auszug": "Operating Instructions Fronius Tauro 50-3 Fronius Tauro ECO 50-3 Fronius Tauro ECO 99-3 Fronius Tauro ECO 100-3 42,0426,0307,EA 041-30112026 EN Operating Instructions",
+            "Deckblatt_Auszug": "Operating Instructions Fronius Tauro 50-3 Fronius Tauro ECO 50-3 Fronius Tauro ECO 99-3 Fronius Tauro ECO 100-3 42,0426,0307,EA 042-02122026 EN Operating Instructions",
             "Dokumentnummer": "42,0426,0307,EA",
-            "Version": "041-30112026",
-            "Ausgabedatum": "30.11.2026"
+            "Version": "042-02122026",
+            "Ausgabedatum": "02.12.2026"
         }
     },
     "https://www.fronius.com/~/downloads/Solar%20Energy/Operating%20Instructions/42,0426,0307,EL.pdf": {
