@@ -1,5 +1,30 @@
 [
     {
+        "datum": "04.12.2026 17:41",
+        "funde": [
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PIC_Reference_Mountain%20Rescue%20Loser_1.png",
+                "bezeichnung": "SE_PIC_Reference_Mountain Rescue Loser_1",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PIC_Reference_Mountain%20Rescue%20Loser_2.png",
+                "bezeichnung": "SE_PIC_Reference_Mountain Rescue Loser_2",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Photos/SE_PIC_Reference_Mountain%20Rescue%20Loser_3.png",
+                "bezeichnung": "SE_PIC_Reference_Mountain Rescue Loser_3",
+                "typ": "NEU"
+            },
+            {
+                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Press%20Releases/PI_SE_Bergrettung_DE.docx",
+                "bezeichnung": "SE_PI_Bergrettung_DE",
+                "typ": "NEU"
+            }
+        ]
+    },
+    {
         "datum": "03.12.2026 10:52",
         "funde": [
             {
@@ -11250,10 +11275,6 @@
     },
     {
         "datum": "16.11.2026 19:00",
-        "funde": []
-    },
-    {
-        "datum": "15.11.2026 16:25",
         "funde": []
     }
 ]
