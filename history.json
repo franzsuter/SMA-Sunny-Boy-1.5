@@ -1,5 +1,9 @@
 [
     {
+        "datum": "05.12.2026 16:51",
+        "funde": []
+    },
+    {
         "datum": "04.12.2026 16:41",
         "funde": []
     },
@@ -1261,25 +1265,5 @@
     {
         "datum": "18.11.2026 16:58",
         "funde": []
-    },
-    {
-        "datum": "17.11.2026 17:25",
-        "funde": [
-            {
-                "url": "https://files.sma.de/downloads/ZE_STPx-80_AR-N 41x0_de_10.pdf",
-                "bezeichnung": "ZE_STPx-80_AR-N 41x0_de_10.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/RCX_Support_commb-de-16.pdf",
-                "bezeichnung": "RCX_Support_commb-de-16.pdf",
-                "typ": "NEU"
-            },
-            {
-                "url": "https://files.sma.de/downloads/RCX_Support_commb-en-16.pdf",
-                "bezeichnung": "RCX_Support_commb-en-16.pdf",
-                "typ": "NEU"
-            }
-        ]
     }
 ]
