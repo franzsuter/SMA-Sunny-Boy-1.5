@@ -1,5 +1,15 @@
 [
     {
+        "datum": "07.12.2026 21:28",
+        "funde": [
+            {
+                "url": "https://files.sma.de/downloads/FW4_03_17_R_STP125-70.zip",
+                "bezeichnung": "FW4_03_17_R_STP125-70.zip",
+                "typ": "NEU"
+            }
+        ]
+    },
+    {
         "datum": "06.12.2026 16:52",
         "funde": []
     },
@@ -1260,10 +1270,6 @@
     },
     {
         "datum": "20.11.2026 16:45",
-        "funde": []
-    },
-    {
-        "datum": "19.11.2026 17:06",
         "funde": []
     }
 ]

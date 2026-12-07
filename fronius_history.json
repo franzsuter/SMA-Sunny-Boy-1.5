@@ -1,5 +1,9 @@
 [
     {
+        "datum": "07.12.2026 22:28",
+        "funde": []
+    },
+    {
         "datum": "06.12.2026 17:52",
         "funde": []
     },
@@ -11266,15 +11270,5 @@
     {
         "datum": "19.11.2026 18:06",
         "funde": []
-    },
-    {
-        "datum": "18.11.2026 17:58",
-        "funde": [
-            {
-                "url": "https://www.fronius.com/~/downloads/Solar%20Energy/Datasheets/SE_Datasheet_Fronius_Symo_GEN24_SC__GEN24_Plus_SC_30_to_120_kW_DE-German.pdf",
-                "bezeichnung": "SE Datenblatt Fronius Symo GEN24 SC & GEN24 Plus SC 3.0 bis 12.0 kW DE",
-                "typ": "UPDATE"
-            }
-        ]
     }
 ]
